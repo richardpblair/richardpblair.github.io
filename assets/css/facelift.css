@@ -1,0 +1,106 @@
+/* Portfolio facelift | Concept A | Stage 1: global styles, navigation and hero.
+   Load after main.css. Existing project-detail pages are not affected. */
+body.index-page {
+  --background-color: #071D29;
+  --default-color: #D6E0E8;
+  --heading-color: #F8FAFC;
+  --accent-color: #C9A84C;
+  --surface-color: #102B39;
+  --contrast-color: #071D29;
+  --nav-color: #D6E0E8;
+  --nav-hover-color: #E3C46F;
+  --default-font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --heading-font: var(--default-font);
+  --nav-font: var(--default-font);
+  --pf-secondary: #0F172A;
+  --pf-muted: #A8BAC8;
+  --pf-teal: #69CFD8;
+  --pf-border: #294553;
+  --pf-width: 1280px;
+  --pf-section-space: 96px;
+  --pf-header-height: 76px;
+  font-family: var(--default-font);
+}
+body.index-page .main > .section { padding-block: var(--pf-section-space); scroll-margin-top: calc(var(--pf-header-height) + 16px); }
+body.index-page .main > .section > .container,
+body.index-page .footer > .container { max-width: var(--pf-width); }
+body.index-page .main > .section:nth-of-type(even) { background: var(--pf-secondary); }
+body.index-page :focus-visible { outline: 2px solid var(--pf-teal); outline-offset: 4px; }
+body.index-page .skip-link { position: fixed; top: 8px; left: 8px; z-index: 10000; padding: 10px 16px; background: var(--accent-color); color: var(--contrast-color); transform: translateY(-150%); }
+body.index-page .skip-link:focus { transform: none; }
+
+/* New navigation. The legacy sidebar CSS remains available for project pages. */
+.index-page .facelift-header { position: sticky; top: 0; z-index: 1000; background: #071D29; border-bottom: 1px solid var(--pf-border); }
+.index-page .pf-nav-inner { max-width: var(--pf-width); min-height: var(--pf-header-height); padding: 0 24px; margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.index-page .pf-brand { display: inline-flex; align-items: center; gap: 12px; color: var(--heading-color); flex-shrink: 0; font-size: 16px; font-weight: 700; letter-spacing: -.025em; }
+.index-page .pf-brand-mark { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--accent-color); border-radius: 8px; color: #E3C46F; font-size: 22px; }
+.index-page .pf-brand span:last-child { display: block; }
+.index-page .pf-brand small { display: block; color: var(--pf-muted); font-size: 10px; letter-spacing: .09em; font-weight: 500; text-transform: uppercase; }
+.index-page .facelift-header .navmenu { flex: 0 1 auto; z-index: auto; }
+.index-page .facelift-header .navmenu ul { display: flex; align-items: center; flex-wrap: nowrap; gap: 2px; padding: 0; margin: 0; width: auto; }
+.index-page .facelift-header .navmenu a { font-size: 14px; font-weight: 550; padding: 10px 10px; line-height: 1.4; }
+.index-page .facelift-header .navmenu a:hover, .index-page .facelift-header .navmenu a.active { color: #E3C46F; }
+.index-page .facelift-header .navmenu a.pf-nav-contact { border: 1px solid var(--accent-color); color: #E3C46F; border-radius: 6px; margin-left: 8px; padding-inline: 16px; }
+.index-page .facelift-header .navmenu a.pf-nav-contact:hover { background: var(--accent-color); color: var(--contrast-color); }
+.index-page .facelift-header .header-toggle { display: none; border: 1px solid var(--pf-border); border-radius: 6px; background: transparent; color: var(--heading-color); width: 44px; height: 44px; font-size: 24px; cursor: pointer; }
+
+/* Hero — no animated text, no unsupported project counts. */
+body.index-page #hero.pf-hero { min-height: auto; padding: 100px 0 48px; display: block; background: radial-gradient(ellipse at 80% 24%, #103747 0%, transparent 45%), #071D29; }
+.index-page #hero.pf-hero .container { padding: 0 24px; }
+.index-page .pf-hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); align-items: center; gap: clamp(32px, 6vw, 88px); }
+.index-page .pf-eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--pf-teal); font-size: 12px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 22px; }
+.index-page .pf-eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--pf-teal); box-shadow: 0 0 12px #69cfd855; flex-shrink: 0; }
+.index-page .pf-hero h1 { margin: 0 0 12px; font-size: clamp(2.6rem, 5.6vw, 4.8rem); font-weight: 750; letter-spacing: -.055em; line-height: 1.06; }
+.index-page .pf-hero .pf-role { font-size: clamp(1.2rem, 2.5vw, 1.8rem); line-height: 1.35; font-weight: 600; color: #E3C46F; margin: 0 0 20px; }
+.index-page .pf-hero .pf-intro { font-size: clamp(1rem, 1.5vw, 1.125rem); line-height: 1.8; color: var(--pf-muted); max-width: 630px; margin: 0 0 28px; }
+.index-page .pf-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.index-page .pf-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 21px; min-height: 48px; border: 1px solid var(--accent-color); border-radius: 6px; font-size: 14px; font-weight: 650; line-height: 1.4; transition: background .2s, color .2s, border-color .2s; }
+.index-page .pf-button-primary { background: var(--accent-color); color: #071D29; }
+.index-page .pf-button-primary:hover { background: #E3C46F; color: #071D29; }
+.index-page .pf-button-secondary { background: transparent; color: #E3C46F; }
+.index-page .pf-button-secondary:hover { background: #102B39; color: #F8FAFC; }
+.index-page .pf-social { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 24px; }
+.index-page .pf-social a { display: inline-flex; gap: 7px; align-items: center; color: var(--pf-muted); font-size: 14px; }
+.index-page .pf-social a:hover { color: var(--pf-teal); }
+.index-page .pf-hero-visual { position: relative; isolation: isolate; display: grid; place-items: center; margin: 0; min-width: 0; }
+.index-page .pf-hero-visual svg { display: block; width: 100%; max-width: 420px; height: auto; }
+.index-page .pf-hero-visual figcaption { font-size: 12px; font-weight: 550; letter-spacing: .12em; text-align: center; text-transform: uppercase; color: var(--pf-muted); margin-top: 8px; }
+.index-page .pf-credentials { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--pf-border); border-bottom: 1px solid var(--pf-border); margin: 64px 0 0; padding: 24px 0; }
+.index-page .pf-credential { text-align: center; padding: 8px 14px; }
+.index-page .pf-credential + .pf-credential { border-left: 1px solid var(--pf-border); }
+.index-page .pf-credential strong { display: block; color: #E3C46F; font-weight: 700; font-size: clamp(1.35rem, 2.5vw, 2rem); line-height: 1.2; }
+.index-page .pf-credential span { display: block; color: var(--pf-muted); font-size: 13px; line-height: 1.4; margin-top: 7px; }
+
+@media (max-width: 991.98px) {
+  body.index-page { --pf-section-space: 64px; --pf-header-height: 68px; }
+  .index-page .pf-nav-inner { flex-wrap: wrap; gap: 0; padding-inline: 20px; }
+  .index-page .facelift-header .header-toggle { display: inline-grid; place-items: center; }
+  .index-page .facelift-header .navmenu { display: none; flex: 1 0 100%; }
+  .index-page .facelift-header.header-show .navmenu { display: block; }
+  .index-page .facelift-header .navmenu ul { display: flex; flex-direction: column; align-items: stretch; padding: 8px 0 16px; border-top: 1px solid var(--pf-border); gap: 2px; }
+  .index-page .facelift-header .navmenu a { padding: 12px; }
+  .index-page .facelift-header .navmenu a.pf-nav-contact { margin: 6px 0 0; }
+  body.index-page #hero.pf-hero { padding-top: 64px; }
+  .index-page .pf-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, .6fr); gap: 24px; }
+  .index-page .pf-credentials { margin-top: 42px; }
+}
+@media (max-width: 767.98px) {
+  body.index-page { --pf-section-space: 40px; }
+  body.index-page #hero.pf-hero { padding: 48px 0 32px; }
+  .index-page #hero.pf-hero .container { padding-inline: 20px; }
+  .index-page .pf-hero-grid { grid-template-columns: 1fr; gap: 28px; }
+  .index-page .pf-hero-visual svg { max-width: 240px; }
+  .index-page .pf-hero-visual figcaption { font-size: 10px; }
+  .index-page .pf-credentials { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 0; margin-top: 32px; padding: 16px 0; }
+  .index-page .pf-credential:nth-child(3) { border-left: 0; }
+  .index-page .pf-credential:nth-child(n+3) { border-top: 1px solid var(--pf-border); padding-top: 16px; }
+}
+@media (max-width: 380px) {
+  .index-page .pf-brand { font-size: 14px; gap: 8px; }
+  .index-page .pf-brand small { font-size: 9px; }
+  .index-page .pf-hero-actions .pf-button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.index-page *, body.index-page *::before, body.index-page *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  body.index-page [data-aos] { opacity: 1 !important; transform: none !important; }
+}
