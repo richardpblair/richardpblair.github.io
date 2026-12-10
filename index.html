@@ -16,6 +16,7 @@
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -25,7 +26,10 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+<link href="assets/css/main.css" rel="stylesheet">
+
+<!-- Portfolio Facelift Styles -->
+<link href="assets/css/facelift.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: MyPage
@@ -38,101 +42,74 @@
 
 <body class="index-page">
 
-  <header id="header" class="header dark-background d-flex flex-column justify-content-between">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="header-top">
-      <div class="profile-img">
-        <img src="assets/img/profile/Headshot.webp" alt="Portrait of Richard Blair" class="img-fluid">
-      </div>
-
-      <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-        <h1 class="sitename">Richard Blair</h1>
+      <a class="skip-link" href="#main-content">Skip to content</a>
+  <header id="header" class="facelift-header">
+    <div class="pf-nav-inner">
+      <a href="#hero" class="pf-brand" aria-label="Richard P. Blair — Home">
+        <span class="pf-brand-mark" aria-hidden="true"><i class="bi bi-shield-lock"></i></span>
+        <span>Richard P. Blair<small>Cybersecurity Portfolio</small></span>
       </a>
-
-      <div class="army-image">
-        <img src="assets/img/portfolio/army_logo.webp" alt="US Army Logo" class="veteran-logo">
-        <span class="veteran-text">US Army Veteran</span>
-      </div>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#certifications"><i class="bi bi-bookmark-check navicon"></i> Certification</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
-    <div class="social-links text-center">
-      <a href="https://github.com/richardpblair" class="github" aria-label="GitHub: richardpblair" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
-      <a href="https://www.linkedin.com/in/richardpblair/" class="linkedin" aria-label="LinkedIn: Richard Blair" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+      <button type="button" class="header-toggle bi bi-list" aria-label="Open navigation" aria-controls="navmenu" aria-expanded="false"></button>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#certifications">Credentials</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#portfolio">Projects</a></li>
+          <li><a href="#resume">Experience</a></li>
+          <li><a href="#contact" class="pf-nav-contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="main">
+  <main class="main" id=""main-content" tabindex="-1">
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row align-items-center">
-          <div class="col-lg-6 order-2 order-lg-1">
-            <div class="hero-content">
-              <h1 data-aos="fade-up" data-aos-delay="200">
-                Fortifying the Digital Frontier For
-                <br>
-                 <span class="typed"
-                       data-typed-items="Yesterday!, Today!, Tomorrow!, The Future!"
-                       data-type-speed="100"
-                       data-back-speed="50"
-                       data-hold-delay="2000"></span>
-              </h1>
-              <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
-                Bridging the gap between the virtual and physical, I specialize in fortifying the digital landscapes we all live in. My work is focused on proactive defense, threat intelligence, and creating a safer online experience for everyone.
-              </p>
-              <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
-                <a href="#portfolio" class="btn-primary">View My Work</a>
-                <a href="#contact" class="btn-secondary">Get In Touch</a>
-              </div>
-              <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
-                <div class="stat-item">
-                  <span class="stat-number">10+</span>
-                  <span class="stat-label">Projects Completed</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">Student</span>
-                  <span class="stat-label">Current Status</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">6</span>
-                  <span class="stat-label">Certifications Earned</span>
-                </div>
-              </div>
+        <!-- Hero Section | Concept A -->
+    <section id="hero" class="section pf-hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="pf-hero-grid">
+          <div class="pf-hero-copy">
+            <span class="pf-eyebrow">Seeking 2027 cybersecurity internships</span>
+            <h1 id="hero-title">Richard P. Blair</h1>
+            <p class="pf-role">Cybersecurity &amp; Information Assurance</p>
+            <p class="pf-intro">U.S. Army veteran, CompTIA-certified IT professional and cybersecurity student at Western Governors University. Hands-on experience in identity and access management, systems administration and cloud infrastructure, with a focus on defensive security.</p>
+            <div class="pf-hero-actions">
+              <a href="#portfolio" class="pf-button pf-button-primary">Explore My Projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              <a href="#resume" class="pf-button pf-button-secondary"><i class="bi bi-file-earmark-text" aria-hidden="true"></i> View Resume</a>
+            </div>
+            <div class="pf-social">
+              <a href="https://www.linkedin.com/in/richardpblair/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>
+              <a href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
             </div>
           </div>
-
-          <div class="col-lg-6 order-1 order-lg-2">
-            <div class="hero-image" data-aos="fade-up" data-aos-delay="300">
-              <div class="image-wrapper">
-                <img src="assets/img/portfolio/Shield.webp" alt="Defense of Cyber World" class="img-fluid main-image">
-                <div class="floating-card card-1" data-aos="fade-up" data-aos-delay="600">
-                  <i class="bi bi-clipboard-check"></i>
-                  <span>Risk Assessment</span>
-                </div>
-                <div class="floating-card card-2" data-aos="fade-up" data-aos-delay="700">
-                  <i class="bi bi-hdd-network"></i>
-                  <span>Wireshark</span>
-                </div>
-                <div class="floating-card card-3" data-aos="fade-up" data-aos-delay="800">
-                  <i class="bi bi-cpu"></i>
-                  <span>SIEM</span>
-                </div>
-              </div>
-            </div>
-          </div>
+          <figure class="pf-hero-visual">
+            <svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="pf-shield-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#143D4B"/><stop offset="1" stop-color="#0A202D"/></linearGradient>
+                <linearGradient id="pf-shield-line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0D68C"/><stop offset="1" stop-color="#A88839"/></linearGradient>
+              </defs>
+              <g fill="none" stroke="#276674" stroke-width="1.2" opacity=".7">
+                <circle cx="210" cy="190" r="170" stroke-dasharray="2 8"/>
+                <circle cx="210" cy="190" r="151"/>
+                <circle cx="210" cy="190" r="132" stroke-dasharray="35 10 4 10"/>
+                <path d="M16 87h42l30 30h32M9 147h45l25 25h35M16 293h42l38-38h25M404 87h-42l-30 30h-32M411 147h-45l-25 25h-35M404 293h-42l-38-38h-25M210 7v38M210 335v38"/>
+              </g>
+              <g fill="#69CFD8"><circle cx="16" cy="87" r="3"/><circle cx="9" cy="147" r="3"/><circle cx="16" cy="293" r="3"/><circle cx="404" cy="87" r="3"/><circle cx="411" cy="147" r="3"/><circle cx="404" cy="293" r="3"/></g>
+              <path d="M210 67 310 105v78c0 66-40 105-100 135-60-30-100-69-100-135v-78z" fill="url(#pf-shield-fill)" stroke="url(#pf-shield-line)" stroke-width="3"/>
+              <path d="M210 85 294 117v66c0 57-34 91-84 117-50-26-84-60-84-117v-66z" fill="none" stroke="#2C5965" stroke-width="1.2"/>
+              <g stroke="#69CFD8" fill="none" stroke-width="1.5" opacity=".65"><path d="M148 137h23l15 15v19M272 137h-23l-15 15v19M145 235h30l12 12v25M275 235h-30l-12 12v25M210 99v23"/><circle cx="148" cy="137" r="3"/><circle cx="272" cy="137" r="3"/><circle cx="145" cy="235" r="3"/><circle cx="275" cy="235" r="3"/></g>
+              <g fill="none" stroke="url(#pf-shield-line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="174" y="180" width="72" height="59" rx="9"/><path d="M186 180v-19a24 24 0 0 1 48 0v19"/><circle cx="210" cy="202" r="5"/><path d="M210 207v12"/></g>
+            </svg>
+            <figcaption>Discipline &middot; Integrity &middot; Continuous Learning</figcaption>
+          </figure>
+        </div>
+        <div class="pf-credentials" aria-label="Career highlights">
+          <div class="pf-credential"><strong>6</strong><span>Individual credentials</span></div>
+          <div class="pf-credential"><strong>2</strong><span>Stackable certifications</span></div>
+          <div class="pf-credential"><strong>U.S. Army</strong><span>Veteran</span></div>
+          <div class="pf-credential"><strong>2027</strong><span>Expected graduation</span></div>
         </div>
       </div>
     </section><!-- /Hero Section -->
