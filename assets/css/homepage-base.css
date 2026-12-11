@@ -1,0 +1,61 @@
+/* Concept A | Homepage-only CSS foundation.
+ * Load after Bootstrap Icons and BEFORE facelift.css.
+ * Replaces Bootstrap CSS and legacy main.css on index.html only.
+ * Compatibility values adapted from Bootstrap v5.3.8 (MIT) and
+ * BootstrapMade MyPage (https://bootstrapmade.com/license/).
+ * Retain the original vendor files and their licenses for legacy project pages.
+ */
+html { scroll-behavior: smooth; }
+body.index-page, body.index-page *, body.index-page *::before, body.index-page *::after { box-sizing: border-box; }
+body.index-page {
+  margin: 0;
+  color: var(--default-color, #D6E0E8);
+  background: var(--background-color, #071D29);
+  font-family: var(--default-font, Inter, system-ui, sans-serif);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+.index-page h1, .index-page h2, .index-page h3, .index-page h4, .index-page h5, .index-page h6 {
+  margin-top: 0; margin-bottom: .5rem; font-weight: 500; line-height: 1.2;
+  color: var(--heading-color); font-family: var(--heading-font);
+}
+.index-page p { margin-top: 0; margin-bottom: 1rem; }
+.index-page ul, .index-page ol { padding-left: 2rem; margin-top: 0; margin-bottom: 1rem; }
+.index-page ul ul, .index-page ol ol, .index-page ol ul, .index-page ul ol { margin-bottom: 0; }
+.index-page figure { margin: 0 0 1rem; }
+.index-page strong, .index-page b { font-weight: bolder; }
+.index-page small { font-size: .875em; }
+.index-page img, .index-page svg { vertical-align: middle; }
+.index-page img { max-width: 100%; }
+.index-page iframe { border: 0; max-width: 100%; }
+.index-page a { color: var(--accent-color); text-decoration: none; transition: .3s; }
+.index-page a:hover { color: color-mix(in srgb, var(--accent-color), transparent 25%); text-decoration: none; }
+.index-page button, .index-page input, .index-page textarea, .index-page select { margin: 0; font: inherit; }
+.index-page button { cursor: pointer; text-transform: none; }
+.index-page [hidden] { display: none !important; }
+.index-page .container { width: 100%; margin-inline: auto; padding-inline: .75rem; }
+.index-page .section { color: var(--default-color); background: var(--background-color); overflow: clip; }
+.index-page .navmenu { padding: 0; display: flex; align-items: center; }
+.index-page .navmenu ul { list-style: none; margin: 0; padding: 0; }
+.index-page .navmenu a, .index-page .navmenu a:focus { color: var(--nav-color); display: flex; align-items: center; white-space: nowrap; width: 100%; font-family: var(--nav-font); }
+.index-page .navmenu a:hover, .index-page .navmenu a.active { color: var(--nav-hover-color); }
+.index-page .d-flex { display: flex !important; }
+.index-page .align-items-center { align-items: center !important; }
+.index-page .justify-content-center { justify-content: center !important; }
+.index-page .visually-hidden {
+  position: absolute !important; width: 1px !important; height: 1px !important;
+  padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important;
+}
+.index-page .scroll-top {
+  position: fixed; visibility: hidden; opacity: 0; right: 15px; bottom: -15px;
+  z-index: 99999; background: var(--accent-color); width: 44px; height: 44px;
+  border-radius: 50%; transition: all .4s;
+}
+.index-page .scroll-top i { font-size: 24px; color: var(--contrast-color); line-height: 0; }
+.index-page .scroll-top:hover { background: color-mix(in srgb, var(--accent-color), transparent 20%); color: var(--contrast-color); }
+.index-page .scroll-top.active { visibility: visible; opacity: 1; bottom: 15px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

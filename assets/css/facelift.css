@@ -345,6 +345,10 @@ body.index-page #hero.pf-hero { min-height: auto; padding: 100px 0 48px; display
   line-height: 1.7;
   color: var(--pf-muted);
 }
+.index-page .pf-education-honors strong {
+  color: #F8FAFC;
+  font-weight: 700;
+}
 .index-page .pf-career-card li::marker,
 .index-page .pf-education-honors li::marker { color: var(--accent-color); }
 .index-page .pf-education-card + .pf-education-card { margin-top: 20px; }
@@ -359,6 +363,18 @@ body.index-page #hero.pf-hero { min-height: auto; padding: 100px 0 48px; display
   background: var(--background-color);
   font-size: 1.4rem;
   margin-bottom: 18px;
+}
+.index-page .pf-academic-recognition {
+  color: #E3C46F;
+  font-size: 0.95rem;
+  font-weight: 650;
+  border-top: 1px solid var(--pf-border);
+  padding-top: 18px;
+  margin: 20px 0 12px;
+}
+
+.index-page .pf-academic-recognition i {
+  margin-right: 6px;
 }
 .index-page .pf-education-card p:not(.pf-career-date):not(.pf-degree) {
   color: var(--pf-muted);
