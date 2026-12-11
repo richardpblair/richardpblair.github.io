@@ -435,7 +435,6 @@
       </div>
     </section><!-- /Resume Section -->
 
-
     <!-- Portfolio Section | Concept A -->
     <section id="portfolio" class="section pf-projects" aria-labelledby="pf-projects-title">
       <div class="container">
@@ -516,115 +515,94 @@
 
 
 
-    <!-- Section Divider -->
-    <hr class="section-divider" data-aos="fade-up" data-aos-delay="100">
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>If you have a project inquiry or just want to connect, please don't hesitate to reach out. I may not have the perfect answer right away
-           (let's be real, that's a 50/50 chance), but I can absolutely promise you 110% effort and a quick response time</p>
-      </div>
-
-      <div class="container" data-aos="fade-up">
-        <div class="row gy-4">
-          <div class="col-lg-5">
-            <div class="info-item">
-              <div class="info-icon">
-                <i class="bi bi-chat-dots"></i>
-              </div>
-              <div class="info-content">
-                <h4>Let's Connect</h4>
-              </div>
+        <!-- Contact Section | Concept A -->
+    <section id="contact" class="section pf-contact" aria-labelledby="pf-contact-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">06 / Professional connections</p>
+          <h2 id="pf-contact-title">Let's Connect</h2>
+          <p>Open to 2027 cybersecurity internship opportunities, professional networking, mentorship and technical collaboration.</p>
+        </div>
+        <div class="pf-contact-grid">
+          <div class="pf-contact-links">
+            <a class="pf-contact-card" href="https://www.linkedin.com/in/richardpblair/" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-linkedin pf-contact-icon" aria-hidden="true"></i>
+              <div><h3>LinkedIn</h3><p>Professional networking</p><span>Connect with me <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></span></div>
+            </a>
+            <a class="pf-contact-card" href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-github pf-contact-icon" aria-hidden="true"></i>
+              <div><h3>GitHub</h3><p>Technical projects and documentation</p><span>Explore my repositories <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></span></div>
+            </a>
+            <div class="pf-contact-card">
+              <i class="bi bi-geo-alt pf-contact-icon" aria-hidden="true"></i>
+              <div><h3>Location</h3><p>Dallas–Fort Worth, Texas</p><span>United States</span></div>
             </div>
-
-            <div class="contact-details">
-              <div class="detail-item">
-                <div class="detail-icon">
-                  <i class="bi bi-envelope-open"></i>
-                </div>
-                <div class="detail-content">
-                  <span class="detail-label">Email me</span>
-                  <span class="detail-value">richardpblair@gmail.com</span>
-                </div>
-              </div>
-
-              <div class="detail-item">
-                <div class="detail-icon">
-                  <i class="bi bi-geo-alt-fill"></i>
-                </div>
-                <div class="detail-content">
-                  <span class="detail-label">Visit me</span>
-                  <span class="detail-value">Dallas, TX 75226</span>
-                </div>
-              </div>
+            <div class="pf-contact-availability">
+              <p class="pf-kicker"><i class="bi bi-circle-fill" aria-hidden="true"></i> Seeking 2027 internships</p>
+              <p>Security Operations · Identity &amp; Access Management · Cloud Security · Incident Response</p>
             </div>
           </div>
-
-          <div class="col-lg-7">
-            <div class="form-wrapper">
-              <div class="form-header">
-                <h3>Send me a message</h3>
+          <div class="pf-contact-form-card">
+            <h3>Send a message</h3>
+            <p class="pf-form-intro">For internship inquiries, project discussions or professional connections. All fields are required.</p>
+            <form action="https://formspree.io/f/mblzvpbq" method="POST" aria-describedby="pf-form-privacy">
+              <div class="pf-form-row">
+                <div class="pf-form-field">
+                  <label for="fullName">Full name</label>
+                  <input id="fullName" name="name" type="text" autocomplete="name" maxlength="120" required>
+                </div>
+                <div class="pf-form-field">
+                  <label for="emailAddress">Email address</label>
+                  <input id="emailAddress" name="email" type="email" autocomplete="email" maxlength="254" required>
+                </div>
               </div>
-
-              <form action="https://formspree.io/f/mblzvpbq" method="POST">
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label for="fullName">Full Name</label>
-                      <input id="fullName" name="name" type="text" required autocomplete="name">
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label for="emailAddress">Email Address</label>
-                      <input id="emailAddress" name="email" type="email" required autocomplete="email">
-                    </div>
-                  </div>
-                </div>
-
-                <div class="form-group">
-                  <label for="subject">Subject</label>
-                  <input id="subject" name="subject" type="text" required autocomplete="organization-title">
-                </div>
-
-                <div class="form-group">
-                  <label for="projectMessage">Message</label>
-                  <textarea id="projectMessage" name="message" rows="5" required></textarea>
-                </div>
-
-                <button type="submit" class="submit-btn">
-                  <span>Send Message</span>
-                  <i class="bi bi-arrow-right"></i>
-                </button>
-              </form>
-            </div>
+              <div class="pf-form-field">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" maxlength="160" required>
+              </div>
+              <div class="pf-form-field">
+                <label for="projectMessage">Message</label>
+                <textarea id="projectMessage" name="message" rows="6" maxlength="4000" required></textarea>
+              </div>
+              <!-- Formspree honeypot. Leave blank; not available to keyboard or screen reader users. -->
+              <div hidden><label for="pf-gotcha">Leave this field empty</label><input id="pf-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+              <p id="pf-form-privacy" class="pf-form-privacy"><i class="bi bi-shield-lock" aria-hidden="true"></i> Messages are submitted via Formspree. Please do not include passwords, confidential information or sensitive personal data.</p>
+              <button type="submit" class="pf-button pf-button-primary"><i class="bi bi-send" aria-hidden="true"></i> Send Message</button>
+            </form>
           </div>
         </div>
       </div>
     </section>
   </main>
-  
-  <footer id="footer" class="footer light-background">
+
+  <!-- Footer | Concept A -->
+  <footer id="footer" class="pf-footer">
     <div class="container">
-      <h3 class="sitename">Richard Blair</h3>
-      <p>Cybersecurity Student • Continuous Learner • Mission-Driven Innovator<br>Building a safer digital world, one project at a time.</p>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/richardpblair" class="github" aria-label="GitHub: richardpblair" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/richardpblair/" class="linkedin" aria-label="LinkedIn: Richard Blair" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+      <div class="pf-footer-top">
+        <div class="pf-footer-brand">
+          <a href="#hero" class="pf-brand" aria-label="Richard P. Blair — Home">
+            <span class="pf-brand-mark" aria-hidden="true"><i class="bi bi-shield-lock"></i></span>
+            <span>Richard P. Blair<small>Cybersecurity &amp; Information Assurance</small></span>
+          </a>
+          <p>U.S. Army veteran · CompTIA certified · WGU cybersecurity student</p>
+        </div>
+        <nav class="pf-footer-links" aria-label="Footer navigation">
+          <a href="#about">About</a><a href="#certifications">Credentials</a><a href="#portfolio">Projects</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="pf-footer-social">
+          <a href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/richardpblair/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+        </div>
       </div>
-      <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Richard Blair</strong> <span>All Rights Reserved</span>
-        </div>
-        <div class="credits">
-          Designed by <a href="https://bootstrapmade.com/mypage-bootstrap-personal-template/" rel="noopener noreferrer">BootstrapMade with template MyPage</a>
-        </div>
+      <p class="pf-footer-motto">Build it. Break it safely. Understand it. Secure it. Document it.</p>
+      <div class="pf-footer-bottom">
+        <p>&copy; 2026 Richard P. Blair. All rights reserved.</p>
+        <p>Design adapted from <a href="https://bootstrapmade.com/mypage-bootstrap-personal-template/">BootstrapMade MyPage</a>.</p>
       </div>
     </div>
   </footer>
+
+
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
