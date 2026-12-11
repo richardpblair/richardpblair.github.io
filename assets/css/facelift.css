@@ -460,3 +460,65 @@ body.index-page #hero.pf-hero { min-height: auto; padding: 100px 0 48px; display
 @media (max-width: 440px) {
   .index-page .pf-project-actions .pf-button, .index-page .pf-project-more .pf-button { width: 100%; }
 }
+/* Concept A | Stage 7: Contact and footer. Append to facelift.css. */
+.index-page .pf-contact > .container,
+.index-page .pf-footer > .container { max-width: var(--pf-width); padding-inline: 24px; }
+.index-page .pf-contact-grid { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.3fr); gap: 32px; align-items: start; }
+.index-page .pf-contact-links { display: grid; gap: 16px; min-width: 0; }
+.index-page .pf-contact-card,
+.index-page .pf-contact-availability,
+.index-page .pf-contact-form-card { min-width: 0; background: var(--surface-color); border: 1px solid var(--pf-border); border-radius: 12px; padding: clamp(20px,3vw,32px); }
+.index-page .pf-contact-card { display: flex; gap: 18px; align-items: flex-start; color: var(--default-color); transition: border-color .2s; }
+.index-page a.pf-contact-card:hover { border-color: var(--accent-color); }
+.index-page .pf-contact-card > div { min-width: 0; overflow-wrap: anywhere; }
+.index-page .pf-contact-icon { display: grid; place-items: center; width: 46px; height: 46px; flex: 0 0 46px; border: 1px solid var(--pf-border); border-radius: 8px; background: var(--background-color); color: #E3C46F; font-size: 1.4rem; }
+.index-page .pf-contact-card h3 { font-size: 1.15rem; font-weight: 650; margin: 0 0 6px; }
+.index-page .pf-contact-card p { font-size: .9rem; color: var(--pf-muted); margin: 0 0 8px; line-height: 1.6; }
+.index-page .pf-contact-card span { font-size: .85rem; font-weight: 600; color: var(--pf-teal); }
+.index-page .pf-contact-card span i { margin-left: 4px; }
+.index-page .pf-contact-availability { border-left: 3px solid var(--accent-color); }
+.index-page .pf-contact-availability .pf-kicker i { font-size: .55rem; margin-right: 6px; vertical-align: middle; }
+.index-page .pf-contact-availability p:last-child { color: var(--pf-muted); font-size: .9rem; margin: 0; line-height: 1.7; }
+.index-page .pf-contact-form-card h3 { font-size: 1.5rem; font-weight: 650; margin: 0 0 10px; }
+.index-page .pf-form-intro { color: var(--pf-muted); font-size: .925rem; line-height: 1.7; margin: 0 0 26px; }
+.index-page .pf-form-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.index-page .pf-form-field { display: grid; gap: 8px; margin-bottom: 20px; min-width: 0; }
+.index-page .pf-form-field label { color: var(--default-color); font-size: .875rem; font-weight: 600; }
+.index-page .pf-form-field input,
+.index-page .pf-form-field textarea { display: block; width: 100%; min-width: 0; min-height: 48px; background: var(--background-color); color: var(--heading-color); border: 1px solid #587382; border-radius: 6px; padding: 12px 14px; font: inherit; line-height: 1.5; }
+.index-page .pf-form-field textarea { resize: vertical; min-height: 150px; }
+.index-page .pf-form-field input:focus,
+.index-page .pf-form-field textarea:focus { border-color: var(--pf-teal); outline: 2px solid var(--pf-teal); outline-offset: 2px; }
+.index-page .pf-contact-form-card [hidden] { display: none !important; }
+.index-page .pf-form-privacy { color: var(--pf-muted); font-size: .825rem; line-height: 1.65; margin: 0 0 20px; }
+.index-page .pf-form-privacy i { color: #E3C46F; margin-right: 4px; }
+.index-page .pf-contact-form-card button { cursor: pointer; }
+.index-page .pf-footer { background: #071D29; border-top: 1px solid var(--pf-border); padding: 40px 0 24px; color: var(--default-color); }
+.index-page .pf-footer-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
+.index-page .pf-footer-brand { min-width: 0; }
+.index-page .pf-footer-brand .pf-brand { white-space: normal; }
+.index-page .pf-footer-brand p { color: var(--pf-muted); font-size: .8rem; line-height: 1.65; margin: 12px 0 0; }
+.index-page .pf-footer-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.index-page .pf-footer-links a { color: var(--default-color); font-size: .875rem; padding-block: 10px; }
+.index-page .pf-footer-social { display: flex; gap: 12px; }
+.index-page .pf-footer-social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--pf-border); border-radius: 6px; color: #E3C46F; font-size: 1.2rem; }
+.index-page .pf-footer-links a:hover,
+.index-page .pf-footer-social a:hover { color: var(--pf-teal); }
+.index-page .pf-footer-social a:hover { border-color: var(--pf-teal); }
+.index-page .pf-footer-motto { color: #E3C46F; text-align: center; font-weight: 600; font-size: .95rem; line-height: 1.6; margin: 32px 0 24px; }
+.index-page .pf-footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-top: 20px; border-top: 1px solid var(--pf-border); }
+.index-page .pf-footer-bottom p { color: var(--pf-muted); font-size: .8rem; line-height: 1.6; margin: 0; }
+.index-page .pf-footer-bottom a { color: var(--pf-teal); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 991.98px) {
+  .index-page .pf-contact-grid { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .index-page .pf-contact-links { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 767.98px) {
+  .index-page .pf-contact > .container, .index-page .pf-footer > .container { padding-inline: 20px; }
+  .index-page .pf-contact-links, .index-page .pf-form-row { grid-template-columns: minmax(0,1fr); }
+  .index-page .pf-form-row { gap: 0; }
+  .index-page .pf-contact-form-card .pf-button { width: 100%; }
+  .index-page .pf-footer-top { align-items: flex-start; flex-direction: column; }
+  .index-page .pf-footer { padding-top: 32px; }
+  .index-page .pf-footer-bottom { flex-direction: column; }
+}
