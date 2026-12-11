@@ -436,102 +436,85 @@
     </section><!-- /Resume Section -->
 
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p><strong>Welcome to my digital sandbox — where curiosity meets caffeine and code meets chaos. This portfolio is a living project, constantly changing as I learn, break, fix, and teach along the way. Stop by often; I promise at least one new experiment and a few fewer bugs each time. I believe learning is best shared, so each project comes with a story — not just about what worked, but what didn’t. After all, in cybersecurity and life, every “oops” is just a prequel to innovation.</strong></p>
-      </div>
+    <!-- Portfolio Section | Concept A -->
+    <section id="portfolio" class="section pf-projects" aria-labelledby="pf-projects-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">05 / Applied technical experience</p>
+          <h2 id="pf-projects-title">Featured Projects</h2>
+          <p>Turning cybersecurity knowledge into practical, documented technical solutions through hands-on labs and development projects.</p>
+        </div>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="portfolio-layout isotope-layout" data-layout="masonry" data-default-filter="*" data-sort="original-order">
-          <div class="filters-wrapper" data-aos="fade-up" data-aos-delay="200">
-            <ul class="isotope-filters portfolio-filters">
-              <li data-filter="*" class="filter-active">All Work</li>
-              <li data-filter=".filter-lab-portfolio">Lab &amp; Portfolio</li>
-              <li data-filter=".filter-cloud-infrastructure">Cloud &amp; Infrastructure</li>
-              <li data-filter=".filter-tools">Tools &amp; Scripts</li>
-              <li data-filter=".filter-learning">Learning &amp; Education</li>
-            </ul>
-          </div>
+        <div class="pf-project-filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-project-filter="all" aria-pressed="true" aria-controls="pf-project-list">All Projects</button>
+          <button type="button" data-project-filter="identity" aria-pressed="false" aria-controls="pf-project-list">Identity &amp; Access</button>
+          <button type="button" data-project-filter="infrastructure" aria-pressed="false" aria-controls="pf-project-list">Infrastructure</button>
+          <button type="button" data-project-filter="development" aria-pressed="false" aria-controls="pf-project-list">Development</button>
+        </div>
+        <p class="visually-hidden" id="pf-project-status" role="status" aria-live="polite"></p>
 
-          <div class="row gy-5 portfolio-container isotope-container align-items-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="col-12 col-md-6 col-lg-4 portfolio-item isotope-item filter-lab-portfolio">
-              <div class="portfolio-card">
-                <div class="portfolio-image">
-                  <img src="assets/img/portfolio/Homelab.png" class="img-fluid" alt="Virtual cybersecurity home lab" loading="lazy" decoding="async">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-actions">
-                      <a href="assets/img/portfolio/Homelab.png" class="glightbox action-btn preview-btn" title="Home Lab"><i class="bi bi-eye"></i></a>
-                      <a href="home-lab.html" class="action-btn details-btn" title="View Project"><i class="bi bi-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-content">
-                  <div class="portfolio-meta">
-                    <span class="portfolio-category">Lab Setup & Portfolio</span>
-                    <span class="portfolio-year">2026</span>
-                  </div>
-                  <h3 class="portfolio-title">Home Lab setup</h3>
-                  <p class="portfolio-description">I built a virtual cybersecurity home lab using Oracle VirtualBox and a pfSense firewall so I can practice
-                  networking, system administration, traffic analysis, and security testing — without my neighbors calling
-                  the FBI because my “learning” looks suspicious from the outside.</p>
-                </div>
+        <div class="pf-project-list" id="pf-project-list">
+          <article class="pf-project-card" data-project-category="identity" aria-labelledby="pf-project-ad">
+            <div class="pf-project-media">
+              <img src="assets/img/active_directory/Active%20directory%20Cover.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="pf-project-content">
+              <div class="pf-project-meta"><span>Identity &amp; access management</span><span>2026</span></div>
+              <h3 id="pf-project-ad">Active Directory &amp; Identity Management Lab</h3>
+              <p>Deployed a Windows Server 2022 domain controller and configured centralized identity management, Group Policy, department-based security groups and resource permissions.</p>
+              <p class="pf-project-evidence"><i class="bi bi-check-circle" aria-hidden="true"></i> Validated domain access, workstation policies and authorized versus unauthorized file access.</p>
+              <ul class="pf-project-tags" aria-label="Technologies"><li>Windows Server 2022</li><li>Active Directory</li><li>RBAC</li><li>Group Policy</li><li>NTFS</li><li>DNS</li></ul>
+              <div class="pf-project-actions">
+                <a class="pf-button pf-button-primary" href="active-directory-domain.html" aria-label="View Active Directory and Identity Management Lab project">View Project <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair/Active-Directory-Domain-Lab" target="_blank" rel="noopener noreferrer" aria-label="Active Directory project repository (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i> Repository <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </div>
+          </article>
 
-            <div class="col-12 col-md-6 col-lg-4 portfolio-item isotope-item filter-lab-portfolio">
-              <div class="portfolio-card">
-                <div class="portfolio-image">
-                  <img src="assets/img/profile-page/OctoCat Sign.png" class="img-fluid" alt="Create a GitHub Page" loading="lazy" decoding="async">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-actions">
-                      <a href="assets/img/profile-page/OctoCat Sign.png" class="glightbox action-btn preview-btn" title="Digital Workspace"><i class="bi bi-eye"></i></a>
-                      <a href="how-to-build-a-profile-page.html" class="action-btn details-btn" title="View Project"><i class="bi bi-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-content">
-                  <div class="portfolio-meta">
-                    <span class="portfolio-category">Lab & Portfolio</span>
-                    <span class="portfolio-year">2026</span>
-                  </div>
-                  <h3 class="portfolio-title">GitHub Setup</h3>
-                  <p class="portfolio-description">This project documents how I built a personal GitHub Pages website to showcase my projects, labs, 
-                    and learning journey — without paying for hosting or monthly fees (because I’m new to IT, not new to budgeting).</p>
-                </div>
+          <article class="pf-project-card" data-project-category="infrastructure" aria-labelledby="pf-project-lab">
+            <div class="pf-project-media">
+              <img src="assets/img/portfolio/Homelab.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="pf-project-content">
+              <div class="pf-project-meta"><span>Network &amp; infrastructure</span><span>2026</span></div>
+              <h3 id="pf-project-lab">Virtual Cybersecurity Home Lab</h3>
+              <p>Built an isolated virtual lab for networking, systems administration and controlled security practice using a pfSense firewall, Windows and Linux virtual machines.</p>
+              <p class="pf-project-evidence"><i class="bi bi-check-circle" aria-hidden="true"></i> Documented network topology and verified connectivity and SSH access.</p>
+              <ul class="pf-project-tags" aria-label="Technologies"><li>VirtualBox</li><li>pfSense</li><li>Windows Server</li><li>Ubuntu</li><li>Kali Linux</li><li>SSH</li></ul>
+              <div class="pf-project-actions">
+                <a class="pf-button pf-button-primary" href="home-lab.html" aria-label="View Virtual Cybersecurity Home Lab project">View Project <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair/Home-Lab-Setup" target="_blank" rel="noopener noreferrer" aria-label="Home lab project repository (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i> Repository <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </div>
+          </article>
 
-            <div class="col-12 col-md-6 col-lg-4 portfolio-item isotope-item filter-lab-portfolio">
-              <div class="portfolio-card">
-                <div class="portfolio-image">
-                  <img src="assets/img/active_directory/Active directory Cover.png" class="img-fluid" alt="Active Directory Domain Lab" loading="lazy" decoding="async">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-actions">
-                      <a href="assets/img/active_directory/Active directory Cover.png" class="glightbox action-btn preview-btn" title="Digital Workspace"><i class="bi bi-eye"></i></a>
-                      <a href="active-directory-domain.html" class="action-btn details-btn" title="View Project"><i class="bi bi-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-content">
-                  <div class="portfolio-meta">
-                    <span class="portfolio-category">Lab & Portfolio</span>
-                    <span class="portfolio-year">2026</span>
-                  </div>
-                  <h3 class="portfolio-title">Active Directory Domain </h3>
-                  <p class="portfolio-description">This project documents the process of building and configuring an Active Directory domain to gain hands-on
-                     experience with domain setup, core services, Organizational Units, and Group Policy management.
-                  </p>
-                </div>
+          <article class="pf-project-card" data-project-category="development" aria-labelledby="pf-project-web">
+            <div class="pf-project-media">
+              <img src="assets/img/profile-page/OctoCat%20Sign.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="pf-project-content">
+              <div class="pf-project-meta"><span>Development &amp; deployment</span><span>2026</span></div>
+              <h3 id="pf-project-web">Professional Cybersecurity Portfolio</h3>
+              <p>Customized and deployed a professional portfolio website using GitHub Pages, HTML, CSS and a Bootstrap-based template to showcase technical work and continued learning.</p>
+              <p class="pf-project-evidence"><i class="bi bi-check-circle" aria-hidden="true"></i> Documented the development workflow, version control and website deployment.</p>
+              <ul class="pf-project-tags" aria-label="Technologies"><li>Git</li><li>GitHub Pages</li><li>HTML &amp; CSS</li><li>Bootstrap</li><li>VS Code</li></ul>
+              <div class="pf-project-actions">
+                <a class="pf-button pf-button-primary" href="how-to-build-a-profile-page.html" aria-label="View Professional Cybersecurity Portfolio project">View Project <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair/How-to-build-a-profile-page" target="_blank" rel="noopener noreferrer" aria-label="Portfolio project repository (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i> Repository <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </div>
+          </article>
+        </div>
 
-          </div>
+        <div class="pf-project-more">
+          <i class="bi bi-github pf-project-more-icon" aria-hidden="true"></i>
+          <div><h3>Explore More on GitHub</h3><p>Technical documentation, project repositories and ongoing professional development.</p></div>
+          <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer">Visit GitHub Profile <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
         </div>
       </div>
-    </section>
-    <!-- /Portfolio Section -->
+    </section><!-- /Portfolio Section -->
+
+
 
     <!-- Section Divider -->
     <hr class="section-divider" data-aos="fade-up" data-aos-delay="100">
@@ -662,7 +645,11 @@
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <!-- Main JS File -->
+<script src="assets/js/main.js"></script>
+
+<!-- Portfolio Project Filters -->
+<script src="assets/js/project-filters.js"></script>
 
 </body>
 
