@@ -27,7 +27,7 @@ function headerToggle() {
   headerToggleBtn.setAttribute(
     'aria-expanded',
     String(isOpen)
-  );s
+  );
 
   headerToggleBtn.setAttribute(
     'aria-label',
