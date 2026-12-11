@@ -12,14 +12,42 @@
   /**
    * Header toggle
    */
-  const headerToggleBtn = document.querySelector('.header-toggle');
+const headerToggleBtn = document.querySelector('.header-toggle');
 
-  function headerToggle() {
-    document.querySelector('#header').classList.toggle('header-show');
-    headerToggleBtn.classList.toggle('bi-list');
-    headerToggleBtn.classList.toggle('bi-x');
-  }
+function headerToggle() {
+  const header = document.querySelector('#header');
+
+  if (!header || !headerToggleBtn) return;
+
+  const isOpen = header.classList.toggle('header-show');
+
+  headerToggleBtn.classList.toggle('bi-list', !isOpen);
+  headerToggleBtn.classList.toggle('bi-x', isOpen);
+
+  headerToggleBtn.setAttribute(
+    'aria-expanded',
+    String(isOpen)
+  );
+
+  headerToggleBtn.setAttribute(
+    'aria-label',
+    isOpen ? 'Close navigation' : 'Open navigation'
+  );
+}
+
+if (headerToggleBtn) {
   headerToggleBtn.addEventListener('click', headerToggle);
+}
+
+document.addEventListener('keydown', function (event) {
+  if (
+    event.key === 'Escape' &&
+    document.querySelector('#header.header-show')
+  ) {
+    headerToggle();
+    headerToggleBtn.focus();
+  }
+});
 
   /**
    * Hide mobile nav on same-page/hash links

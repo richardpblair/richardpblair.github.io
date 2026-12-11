@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Richard Blair — Cybersecurity Portfolio</title>
-  <meta name="description" content="Cybersecurity student and veteran — projects in network defense, endpoint hardening, SIEM, and more.">
+  <title>Richard P. Blair | Cybersecurity Portfolio</title>
+  <meta name="description" content="Richard P. Blair — U.S. Army veteran, CompTIA-certified IT professional and WGU cybersecurity student seeking 2027 cybersecurity internships. Explore technical projects, credentials and professional experience.">
   <meta name="keywords" content="cybersecurity, SOC, SIEM, network defense, risk assessment, portfolio">
 
   <!-- Favicons -->
@@ -15,17 +15,16 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Lightweight Homepage Foundation -->
+  <link href="assets/css/homepage-base.css" rel="stylesheet">
+
+  <!-- Concept A Design -->
+  <link href="assets/css/facelift.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: MyPage
@@ -38,977 +37,589 @@
 
 <body class="index-page">
 
-  <header id="header" class="header dark-background d-flex flex-column justify-content-between">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="header-top">
-      <div class="profile-img">
-        <img src="assets/img/profile/Headshot.webp" alt="Portrait of Richard Blair" class="img-fluid">
-      </div>
-
-      <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-        <h1 class="sitename">Richard Blair</h1>
+      <a class="skip-link" href="#main-content">Skip to content</a>
+  <header id="header" class="facelift-header">
+    <div class="pf-nav-inner">
+      <a href="#hero" class="pf-brand" aria-label="Richard P. Blair — Home">
+        <span class="pf-brand-mark" aria-hidden="true"><i class="bi bi-shield-lock"></i></span>
+        <span>Richard P. Blair<small>Cybersecurity Portfolio</small></span>
       </a>
-
-      <div class="army-image">
-        <img src="assets/img/portfolio/army_logo.webp" alt="US Army Logo" class="veteran-logo">
-        <span class="veteran-text">US Army Veteran</span>
-      </div>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#certifications"><i class="bi bi-bookmark-check navicon"></i> Certification</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
-    <div class="social-links text-center">
-      <a href="https://github.com/richardpblair" class="github" aria-label="GitHub: richardpblair" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
-      <a href="https://www.linkedin.com/in/richardpblair/" class="linkedin" aria-label="LinkedIn: Richard Blair" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+      <button type="button" class="header-toggle bi bi-list" aria-label="Open navigation" aria-controls="navmenu" aria-expanded="false"></button>
+      <nav id="navmenu" class="navmenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#certifications">Credentials</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#portfolio">Projects</a></li>
+          <li><a href="#resume">Experience</a></li>
+          <li><a href="#contact" class="pf-nav-contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="main">
+  <main class="main" id="main-content" tabindex="-1">
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row align-items-center">
-          <div class="col-lg-6 order-2 order-lg-1">
-            <div class="hero-content">
-              <h1 data-aos="fade-up" data-aos-delay="200">
-                Fortifying the Digital Frontier For
-                <br>
-                 <span class="typed"
-                       data-typed-items="Yesterday!, Today!, Tomorrow!, The Future!"
-                       data-type-speed="100"
-                       data-back-speed="50"
-                       data-hold-delay="2000"></span>
-              </h1>
-              <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
-                Bridging the gap between the virtual and physical, I specialize in fortifying the digital landscapes we all live in. My work is focused on proactive defense, threat intelligence, and creating a safer online experience for everyone.
-              </p>
-              <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
-                <a href="#portfolio" class="btn-primary">View My Work</a>
-                <a href="#contact" class="btn-secondary">Get In Touch</a>
-              </div>
-              <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
-                <div class="stat-item">
-                  <span class="stat-number">10+</span>
-                  <span class="stat-label">Projects Completed</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">Student</span>
-                  <span class="stat-label">Current Status</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">6</span>
-                  <span class="stat-label">Certifications Earned</span>
-                </div>
-              </div>
+        <!-- Hero Section | Concept A -->
+    <section id="hero" class="section pf-hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="pf-hero-grid">
+          <div class="pf-hero-copy">
+            <span class="pf-eyebrow">Seeking 2027 cybersecurity internships</span>
+            <h1 id="hero-title">Richard P. Blair</h1>
+            <p class="pf-role">Cybersecurity &amp; Information Assurance</p>
+            <p class="pf-intro">U.S. Army veteran, CompTIA-certified IT professional and cybersecurity student at Western Governors University. Hands-on experience in identity and access management, systems administration and cloud infrastructure, with a focus on defensive security.</p>
+            <div class="pf-hero-actions">
+              <a href="#portfolio" class="pf-button pf-button-primary">Explore My Projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              <a href="#resume" class="pf-button pf-button-secondary"><i class="bi bi-file-earmark-text" aria-hidden="true"></i> View Resume</a>
+            </div>
+            <div class="pf-social">
+              <a href="https://www.linkedin.com/in/richardpblair/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>
+              <a href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
             </div>
           </div>
-
-          <div class="col-lg-6 order-1 order-lg-2">
-            <div class="hero-image" data-aos="fade-up" data-aos-delay="300">
-              <div class="image-wrapper">
-                <img src="assets/img/portfolio/Shield.webp" alt="Defense of Cyber World" class="img-fluid main-image">
-                <div class="floating-card card-1" data-aos="fade-up" data-aos-delay="600">
-                  <i class="bi bi-clipboard-check"></i>
-                  <span>Risk Assessment</span>
-                </div>
-                <div class="floating-card card-2" data-aos="fade-up" data-aos-delay="700">
-                  <i class="bi bi-hdd-network"></i>
-                  <span>Wireshark</span>
-                </div>
-                <div class="floating-card card-3" data-aos="fade-up" data-aos-delay="800">
-                  <i class="bi bi-cpu"></i>
-                  <span>SIEM</span>
-                </div>
-              </div>
-            </div>
-          </div>
+          <figure class="pf-hero-visual">
+            <svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="pf-shield-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#143D4B"/><stop offset="1" stop-color="#0A202D"/></linearGradient>
+                <linearGradient id="pf-shield-line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0D68C"/><stop offset="1" stop-color="#A88839"/></linearGradient>
+              </defs>
+              <g fill="none" stroke="#276674" stroke-width="1.2" opacity=".7">
+                <circle cx="210" cy="190" r="170" stroke-dasharray="2 8"/>
+                <circle cx="210" cy="190" r="151"/>
+                <circle cx="210" cy="190" r="132" stroke-dasharray="35 10 4 10"/>
+                <path d="M16 87h42l30 30h32M9 147h45l25 25h35M16 293h42l38-38h25M404 87h-42l-30 30h-32M411 147h-45l-25 25h-35M404 293h-42l-38-38h-25M210 7v38M210 335v38"/>
+              </g>
+              <g fill="#69CFD8"><circle cx="16" cy="87" r="3"/><circle cx="9" cy="147" r="3"/><circle cx="16" cy="293" r="3"/><circle cx="404" cy="87" r="3"/><circle cx="411" cy="147" r="3"/><circle cx="404" cy="293" r="3"/></g>
+              <path d="M210 67 310 105v78c0 66-40 105-100 135-60-30-100-69-100-135v-78z" fill="url(#pf-shield-fill)" stroke="url(#pf-shield-line)" stroke-width="3"/>
+              <path d="M210 85 294 117v66c0 57-34 91-84 117-50-26-84-60-84-117v-66z" fill="none" stroke="#2C5965" stroke-width="1.2"/>
+              <g stroke="#69CFD8" fill="none" stroke-width="1.5" opacity=".65"><path d="M148 137h23l15 15v19M272 137h-23l-15 15v19M145 235h30l12 12v25M275 235h-30l-12 12v25M210 99v23"/><circle cx="148" cy="137" r="3"/><circle cx="272" cy="137" r="3"/><circle cx="145" cy="235" r="3"/><circle cx="275" cy="235" r="3"/></g>
+              <g fill="none" stroke="url(#pf-shield-line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="174" y="180" width="72" height="59" rx="9"/><path d="M186 180v-19a24 24 0 0 1 48 0v19"/><circle cx="210" cy="202" r="5"/><path d="M210 207v12"/></g>
+            </svg>
+            <figcaption>Discipline &middot; Integrity &middot; Continuous Learning</figcaption>
+          </figure>
+        </div>
+        <div class="pf-credentials" aria-label="Career highlights">
+          <div class="pf-credential"><strong>6</strong><span>Individual credentials</span></div>
+          <div class="pf-credential"><strong>2</strong><span>Stackable certifications</span></div>
+          <div class="pf-credential"><strong>U.S. Army</strong><span>Veteran</span></div>
+          <div class="pf-credential"><strong>2027</strong><span>Expected graduation</span></div>
         </div>
       </div>
     </section><!-- /Hero Section -->
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <div class="intro-header text-center" data-aos="fade-up" data-aos-delay="150">
-              <h2>Hi, I'm Richard Blair</h2>
-              <p class="subtitle">Digital Security Practitioner &amp; Creative Strategist</p>
+    <!-- About Section | Concept A -->
+    <section id="about" class="section pf-about" aria-labelledby="pf-about-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">01 / Professional introduction</p>
+          <h2 id="pf-about-title">About Me</h2>
+          <p>Military discipline. Practical IT experience. Continuous learning.</p>
+        </div>
+        <div class="pf-about-grid">
+          <aside class="pf-profile-card">
+            <img class="pf-headshot" src="assets/img/profile/Headshot.webp" alt="Professional portrait of Richard P. Blair" loading="lazy" decoding="async">
+            <h3>Richard P. Blair</h3>
+            <p>Cybersecurity student &amp; volunteer IT administrator</p>
+            <div class="pf-profile-meta">
+              <span><i class="bi bi-geo-alt" aria-hidden="true"></i> Dallas–Fort Worth, Texas</span>
+              <span><i class="bi bi-shield-check" aria-hidden="true"></i> U.S. Army veteran</span>
+              <span><i class="bi bi-mortarboard" aria-hidden="true"></i> Western Governors University</span>
+              <span><i class="bi bi-calendar-check" aria-hidden="true"></i> Seeking 2027 internships</span>
             </div>
-
-            <div class="main-content-wrapper">
-              <div class="row align-items-start">
-
-                <div class="col-lg-4" data-aos="fade-right" data-aos-delay="200">
-                  <div class="profile-section">
-                    <div class="profile-image-container">
-                      <img src="assets/img/profile/Richtropical.webp" alt="Richard Blair Watching Sunrise" class="img-fluid" loading="lazy" decoding="async">
-                    </div>
-                    <div class="profile-meta">
-                      <div class="location">
-                        <i class="bi bi-geo-alt"></i>
-                        <span>Dallas, TX</span>
-                      </div>
-                      <div class="status">
-                        <div class="status-indicator-work"></div>
-                        <span>Available for Work</span>  
-                      </div>
-                      <div class="status">
-                        <div class="status-indicator-project"></div>
-                        <span>Available for Projects</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <br><br>
-
-                  <div class="expertise-grid">
-                      <div class="expertise-item" data-aos="zoom-in" data-aos-delay="300">
-                        <div class="expertise-icon">
-                          <i class="bi bi-clipboard-check"></i>
-                        </div>
-                        <div class="expertise-content">
-                          <h4>Risk Assessment</h4>
-                          <p>Identifying vulnerabilities before they become threats.</p>
-                        </div>
-                      </div>
-
-                      <div class="expertise-item" data-aos="zoom-in" data-aos-delay="350">
-                        <div class="expertise-icon">
-                          <i class="bi bi-lightbulb"></i>
-                        </div>
-                        <div class="expertise-content">
-                          <h4>Learning &amp; Teaching Skills</h4>
-                          <p>Always learning, always sharing the knowledge.</p>
-                        </div>
-                      </div>
-
-                      <div class="expertise-item" data-aos="zoom-in" data-aos-delay="400">
-                        <div class="expertise-icon">
-                          <i class="bi bi-people"></i>
-                        </div>
-                        <div class="expertise-content">
-                          <h4>Communication and Teamwork</h4>
-                          <p>Building trust through clear, focused collaboration</p>
-                        </div>
-                      </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-8" data-aos="fade-left" data-aos-delay="250">
-                  <div class="content-area">
-
-                    <div class="story-block">
-                      <p class="lead-text"> I’m a cybersecurity professional in training with 24 years of experience in military, law enforcement, and federal service environments where attention to detail, integrity, and risk awareness weren’t optional. My career has been built on protecting people and systems under pressure, and now I’m applying that same mission-driven mindset to the digital front lines.</p>
-
-                      <p class="lead-text"> Currently pursuing a B.S. in Cybersecurity and Information Assurance at Western Governors University, I’m expanding my technical toolkit through hands-on labs and certifications like the Google Cybersecurity Certificate. My work with the U.S. Department of Veterans Affairs and Spokane County strengthened my skills in compliance, incident response, and security training — experiences that translate directly into threat detection, analysis, and prevention.</p>
-
-                      <p class="lead-text"> I’m passionate about continuous learning, mentoring others, and contributing to secure and resilient IT systems. My current focus areas include SOC operations, endpoint hardening, and the role of cybersecurity in AI.</p>
-
-                      <p class="lead-text"> When I’m not studying or working on my home cybersecurity lab, I’m mentoring veterans, collaborating with nonprofit teams, and enjoying the open road with fellow members of the Combat Veterans Motorcycle Association.</p>
-
-                      <p class="lead-text"> 🛡️ Mission-driven. Data-informed. Always learning.
-                      Let’s connect — I’m open to collaborations, mentorship, and opportunities in cybersecurity or IT support.</p>
-                    </div>
-
-                    <div class="philosophy-quote" data-aos="fade-up" data-aos-delay="450">
-                      <div class="quote-mark">"</div>
-                      <p>“In cybersecurity, the more I learn, the more I share — because knowledge unshared is a vulnerability.”</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <a class="pf-button pf-button-secondary" href="https://www.linkedin.com/in/richardpblair/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i> Connect on LinkedIn</a>
+          </aside>
+          <div class="pf-about-copy">
+            <h3>From public service to cybersecurity</h3>
+            <p>My background in military service, law enforcement and federal service has shaped my approach to risk awareness, accountability, teamwork and problem-solving. I am now applying those strengths to information technology and defensive cybersecurity.</p>
+            <p>I am pursuing a Bachelor of Science in Cybersecurity and Information Assurance at Western Governors University. Through hands-on labs, industry credentials and practical technology administration, I am developing skills in identity and access management, networking, systems administration and security operations.</p>
+            <h3>Practical technology administration</h3>
+            <p>As Texas State Webmaster and Chapter Webmaster for the Combat Veterans Motorcycle Association®, I volunteer in IT administration, supporting nonprofit technology operations, access permissions, cloud services and digital infrastructure.</p>
+            <div class="pf-about-roles">
+              <article><i class="bi bi-cloud-check" aria-hidden="true"></i><div><h4>Texas State Webmaster</h4><p>Microsoft 365, SharePoint Online, identity and access management, DNS and technical support.</p></div></article>
+              <article><i class="bi bi-hdd-network" aria-hidden="true"></i><div><h4>Chapter Webmaster</h4><p>WordPress administration, mobile application development, backups, recovery and deployment.</p></div></article>
             </div>
+            <h3>My next mission</h3>
+            <p>I am seeking 2027 cybersecurity internship opportunities in security operations, incident response, identity and access management, cloud security and information security.</p>
+            <blockquote class="pf-philosophy">Build it. Break it safely. Understand it. Secure it. Document it.</blockquote>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section Divider -->
-    <hr class="section-divider" data-aos="fade-up" data-aos-delay="100">
-    
-    <!-- Certification Section -->
-    <section id="certifications" class="certifications section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Certifications</h2>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div style="text-align: center;">
-          <iframe 
-            src="https://tryhackme.com/api/v2/badges/public-profile?userPublicId=2681509" 
-            style='border:none; width: 330px; height: 90px'>
-          </iframe>
+    <!-- Certification Section | Concept A -->
+    <section id="certifications" class="section pf-certifications" aria-labelledby="pf-cert-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">02 / Professional qualifications</p>
+          <h2 id="pf-cert-title">Certifications &amp; Credentials</h2>
+          <p>Industry credentials supporting my technical foundation and continued professional development.</p>
         </div>
-      </div>
-      <br>
-      <div class="container" data-aos="fade-up" data-aos-delay="200">
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <div class="text-center mb-4">
-              <p class="lead-text">
-                Verified credentials - click a badge to view official validation.
-              </p>
-              <div class="cert-grid">
-                <!-- Badge Card 1 -->
-                <a class="cert-card"
-                  href="https://www.credly.com/badges/90de3baf-e15b-4c7f-96e8-2e9367e14d90/public_url"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="assets/img/portfolio/google-cybersecurity-professional-certificate-v2.png"
-                    alt="google-cybersecurity-professional-certificate-v2"
-                    loading="lazy">
-                  <div class="cert-meta">
-                    <div class="cert-name">Google Cybersecurity Professional Certificate V2</div>
-                    <div class="cert-issuer">Issuer: Coursera</div>
-                  </div>
-                </a>
-
-                <!-- Badge Card 2 -->
-                <a class="cert-card"
-                  href="https://www.credly.com/badges/4282267b-0a98-4ced-b09a-d9978ad6007b/public_url"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="assets/img/portfolio/comptia-a-ce-certification.1.png"
-                    alt="comptia-a+-certification"
-                    loading="lazy">
-                  <div class="cert-meta">
-                    <div class="cert-name">CompTIA A+ Certification</div>
-                    <div class="cert-issuer">Issuer: CompTIA</div>
-                  </div>
-                </a>
-
-                <!-- Badge Card 3 -->
-                <a class="cert-card"
-                  href="https://www.credly.com/badges/ec34491b-f2c7-4d90-a520-84ce6963d256"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="assets/img/portfolio/comptia-network-ce-certification.1.png"
-                    alt="comptia-network+-certification"
-                    loading="lazy">
-                  <div class="cert-meta">
-                    <div class="cert-name">CompTIA Network+ Certifation</div>
-                    <div class="cert-issuer">Issuer: CompTIA</div>
-                  </div>
-                </a>
-
-                <!-- Badge Card 4 -->
-                <a class="cert-card"
-                  href="https://www.credly.com/earner/earned/badge/4b116ef9-32f4-4756-803d-83d0f1324658"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="assets\img\portfolio\Security+.png"
-                    alt="comptia-security+-certification"
-                    loading="lazy">
-                  <div class="cert-meta">
-                    <div class="cert-name">CompTIA Security+ Certification</div>
-                    <div class="cert-issuer">Issuer: CompTIA</div>
-                  </div>
-                </a>
-
-                <!-- Badge Card 5 -->
-                <a class="cert-card"
-                  href="https://www.credly.com/earner/earned/badge/baf69e3f-52e6-4ed3-864d-5f01af390a4a"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="assets\img\portfolio\comptia-project-ce-certification.png"
-                    alt="comptia-project+-certification"
-                    loading="lazy">
-                  <div class="cert-meta">
-                    <div class="cert-name">CompTIA Project+ Certification</div>
-                    <div class="cert-issuer">Issuer: CompTIA</div>
-                  </div>
-                </a>
-
-                <!-- Badge Card 6 -->
-                <a class="cert-card"
-                  href="https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNIIvDUONJFrgY%2b8fgKNEM5M"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="assets\img\portfolio\ITIL.png"
-                    alt="ITIL-certification"
-                    loading="lazy">
-                  <div class="cert-meta">
-                    <div class="cert-name">ITIL® 4 Foundation Certification</div>
-                    <div class="cert-issuer">Issuer: PeopleCert</div>
-                  </div>
-                </a>
-
-                <!-- Badge Card 7 -->
-                <a class="cert-card"
-                  href="https://www.credly.com/badges/90be35e7-c25e-4296-8fe4-55590c70d4f9"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  <img src="assets\img\portfolio\comptia-it-operations-specialist-cios-stackable-certification.png"
-                    alt="comptia-ciso-certification"
-                    loading="lazy">
-                  <div class="cert-meta">
-                    <div class="cert-name">CompTIA CISO Certification</div>
-                    <div class="cert-issuer">Issuer: CompTIA</div>
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
+        <h3 class="pf-cert-group-title">Individual credentials <span>06</span></h3>
+        <div class="pf-cert-grid">
+          <article class="pf-cert-card">
+            <img src="assets/img/portfolio/Security+.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>CompTIA Security+</h4>
+            <p>CompTIA</p>
+            <a href="https://www.credly.com/badges/4b116ef9-32f4-4756-803d-83d0f1324658/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA Security+ (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="pf-cert-card">
+            <img src="assets/img/portfolio/comptia-network-ce-certification.1.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>CompTIA Network+</h4>
+            <p>CompTIA</p>
+            <a href="https://www.credly.com/badges/ec34491b-f2c7-4d90-a520-84ce6963d256/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA Network+ (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="pf-cert-card">
+            <img src="assets/img/portfolio/comptia-a-ce-certification.1.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>CompTIA A+</h4>
+            <p>CompTIA</p>
+            <a href="https://www.credly.com/badges/4282267b-0a98-4ced-b09a-d9978ad6007b/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA A+ (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="pf-cert-card">
+            <img src="assets/img/portfolio/comptia-project-ce-certification.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>CompTIA Project+</h4>
+            <p>CompTIA</p>
+            <a href="https://www.credly.com/badges/baf69e3f-52e6-4ed3-864d-5f01af390a4a/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA Project+ (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="pf-cert-card">
+            <img src="assets/img/portfolio/ITIL.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>ITIL® 4 Foundation</h4>
+            <p>PeopleCert</p>
+            <a href="https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNIIvDUONJFrgY%2b8fgKNEM5M" target="_blank" rel="noopener noreferrer" aria-label="Verify ITIL® 4 Foundation (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="pf-cert-card">
+            <img src="assets/img/portfolio/google-cybersecurity-professional-certificate-v2.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>Google Cybersecurity Professional Certificate</h4>
+            <p>Google / Coursera</p>
+            <a href="https://www.credly.com/badges/90de3baf-e15b-4c7f-96e8-2e9367e14d90/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify Google Cybersecurity Professional Certificate (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <h3 class="pf-cert-group-title">CompTIA stackable certifications <span>02</span></h3>
+        <div class="pf-stack-grid">
+          <article class="pf-cert-card pf-stack-card">
+            <img src="assets/img/portfolio/CSIS.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>CompTIA Secure Infrastructure Specialist (CSIS)</h4>
+            <p>A+ · Network+ · Security+</p>
+            <a href="https://www.credly.com/badges/6116b89c-bcc5-40db-9991-f3b7f9735abc/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA CSIS (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="pf-cert-card pf-stack-card">
+            <img src="assets/img/portfolio/comptia-it-operations-specialist-cios-stackable-certification.png" alt="" width="104" height="104" loading="lazy" decoding="async">
+            <h4>CompTIA IT Operations Specialist (CIOS)</h4>
+            <p>A+ · Network+</p>
+            <a href="https://www.credly.com/badges/90be35e7-c25e-4296-8fe4-55590c70d4f9/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify CompTIA CIOS (opens in a new tab)">Verify credential <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+        <div class="pf-learning-card">
+          <div><p class="pf-kicker">Continuous learning</p><h3>Hands-on practice</h3><p>Building practical cybersecurity skills through guided labs and independent learning.</p></div>
+          <iframe src="https://tryhackme.com/api/v2/badges/public-profile?userPublicId=2681509" title="Richard Blair's TryHackMe public profile badge" width="330" height="90" loading="lazy"></iframe>
         </div>
       </div>
     </section>
 
-    <!-- Section Divider -->
-    <hr class="section-divider" data-aos="fade-up" data-aos-delay="100">
-    
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <div class="intro-content text-center mb-5" data-aos="fade-up" data-aos-delay="150">
-              <p class="lead-text">Mastery achieved through continuous exploration and dedicated building on core strengths</p>
-            </div>
+    <!-- Skills Section | Concept A -->
+    <section id="skills" class="section pf-skills" aria-labelledby="pf-skills-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">03 / Technical capabilities</p>
+          <h2 id="pf-skills-title">Technical Competencies</h2>
+          <p>Practical administration experience, hands-on cybersecurity labs and academic development.</p>
+        </div>
+        <div class="pf-skills-grid">
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-people" aria-hidden="true"></i></div>
+            <h3>Identity &amp; Access Management</h3>
+            <p class="pf-skill-context">Volunteer administration · Lab experience</p>
+            <p class="pf-skill-description">Managing identities, permissions and access controls through organizational administration and Active Directory labs.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>Active Directory</li>
+              <li>Microsoft Entra ID</li>
+              <li>RBAC</li>
+              <li>MFA</li>
+              <li>Group Policy</li>
+              <li>NTFS permissions</li>
+            </ul>
+          </article>
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-cloud" aria-hidden="true"></i></div>
+            <h3>Cloud &amp; IT Administration</h3>
+            <p class="pf-skill-context">Volunteer administration</p>
+            <p class="pf-skill-description">Supporting nonprofit cloud services, collaboration platforms and digital infrastructure.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>Microsoft 365</li>
+              <li>SharePoint Online</li>
+              <li>Microsoft Teams</li>
+              <li>Cloudflare</li>
+              <li>DNS administration</li>
+            </ul>
+          </article>
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-hdd-network" aria-hidden="true"></i></div>
+            <h3>Networking &amp; Network Security</h3>
+            <p class="pf-skill-context">Hands-on labs</p>
+            <p class="pf-skill-description">Building virtual networks and validating connectivity, firewall configuration and network services.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>TCP/IP</li>
+              <li>DNS</li>
+              <li>DHCP</li>
+              <li>pfSense</li>
+              <li>Wireshark</li>
+              <li>SSH</li>
+              <li>TLS</li>
+            </ul>
+          </article>
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+            <h3>Cybersecurity Operations</h3>
+            <p class="pf-skill-context">Coursework · Guided labs</p>
+            <p class="pf-skill-description">Developing defensive security knowledge through coursework, case studies and controlled exercises.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>Incident response</li>
+              <li>Risk assessment</li>
+              <li>Digital forensics</li>
+              <li>Endpoint hardening</li>
+              <li>SIEM fundamentals</li>
+            </ul>
+          </article>
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-terminal" aria-hidden="true"></i></div>
+            <h3>Systems &amp; Virtualization</h3>
+            <p class="pf-skill-context">Hands-on labs</p>
+            <p class="pf-skill-description">Configuring virtual systems and practicing operating system administration in isolated environments.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>Windows 11</li>
+              <li>Windows Server 2022</li>
+              <li>Ubuntu</li>
+              <li>Kali Linux</li>
+              <li>VMware Workstation</li>
+              <li>VirtualBox</li>
+            </ul>
+          </article>
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-code-slash" aria-hidden="true"></i></div>
+            <h3>Development &amp; Automation</h3>
+            <p class="pf-skill-context">Practical projects · Foundational study</p>
+            <p class="pf-skill-description">Maintaining websites and mobile applications, using version control and developing scripting fundamentals.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>HTML &amp; CSS</li>
+              <li>Git &amp; GitHub</li>
+              <li>Visual Studio Code</li>
+              <li>React Native</li>
+              <li>Expo</li>
+              <li>Firebase</li>
+              <li>Python (foundational)</li>
+            </ul>
+          </article>
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-lock" aria-hidden="true"></i></div>
+            <h3>Security Tools</h3>
+            <p class="pf-skill-context">Academic and lab experience</p>
+            <p class="pf-skill-description">Using technical tools in authorized learning environments to build analysis and investigation skills.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>Nmap</li>
+              <li>Wireshark</li>
+              <li>Autopsy</li>
+              <li>OpenSSL</li>
+            </ul>
+          </article>
+          <article class="pf-skill-card">
+            <div class="pf-skill-icon"><i class="bi bi-clipboard-check" aria-hidden="true"></i></div>
+            <h3>IT Service Management</h3>
+            <p class="pf-skill-context">Professional experience · ITIL</p>
+            <p class="pf-skill-description">Applying structured support, documentation, training and change practices to technology services.</p>
+            <ul class="pf-skill-tags" aria-label="Technologies and concepts">
+              <li>ITIL 4</li>
+              <li>Technical support</li>
+              <li>Change management</li>
+              <li>Documentation</li>
+              <li>Training</li>
+            </ul>
+          </article>
+        </div>
+        <div class="pf-strengths">
+          <div class="pf-skill-icon"><i class="bi bi-people" aria-hidden="true"></i></div>
+          <div>
+            <h3>Professional strengths</h3>
+            <p>Leadership, analytical thinking, communication, training, teamwork and regulatory compliance.</p>
           </div>
         </div>
+      </div>
+    </section><!-- /Skills Section -->
 
-        <div class="row">
-          <div class="col-lg-8">
-            <div class="skills-container">
-
-              <div class="skill-category skills-animation" data-aos="fade-up" data-aos-delay="200">
-                <div class="category-header">
-                  <h3 class="category-title">Technical Expertise</h3>
-                  <p class="category-subtitle">Core development and technical skills</p>
-                </div>
-                <div class="skills-list">
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Network Defense & Monitoring</span>
-                      <span class="skill-percentage">45%</span>
-                    </div>
-                    <div class="progress">
-                     <div class="progress-bar" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Endpoint Hardening</span>
-                      <span class="skill-percentage">45%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Identity & Access Management</span>
-                      <span class="skill-percentage">50%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="skill-category skills-animation" data-aos="fade-up" data-aos-delay="250">
-                <div class="category-header">
-                  <h3 class="category-title">Soft Skills</h3>
-                  <p class="category-subtitle">Communicate, collaborate and teach</p>
-                </div>
-                <div class="skills-list">
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Communication & Reporting</span>
-                      <span class="skill-percentage">94%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Analytical Thinking</span>
-                      <span class="skill-percentage">86%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Collaboration & Teamwork</span>
-                      <span class="skill-percentage">90%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="skill-category skills-animation" data-aos="fade-up" data-aos-delay="300">
-                <div class="category-header">
-                  <h3 class="category-title">Strategic Leadership</h3>
-                  <p class="category-subtitle">Aligning security with mission, compliance, and organization goals</p>
-                </div>
-                <div class="skills-list">
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Training Program Development</span>
-                      <span class="skill-percentage">90%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Risk Assessment & Mitigation Planning</span>
-                      <span class="skill-percentage">80%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                  <div class="skill-row">
-                    <div class="skill-info">
-                      <span class="skill-name">Compliance & Governance</span>
-                      <span class="skill-percentage">83%</span>
-                    </div>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4">
-            <div class="skills-sidebar">
-              <div class="expertise-highlight" data-aos="fade-up" data-aos-delay="350">
-                <div class="highlight-icon">
-                  <i class="bi bi-trophy"></i>
-                </div>
-                <h4 class="highlight-title">Years of Experience</h4>
-                <div class="experience-number">
-                  <span class="experience-value" data-count="10" data-count-duration="1200">0</span>
-                  <span class="experience-label">Years</span>
-                </div>
-                <p class="highlight-description">Dedicated to mastering the craft of digital security and strategic problem-solving.</p>
-              </div>
-
-              <div class="technologies-section" data-aos="fade-up" data-aos-delay="400">
-                <h5 class="tech-title">Primary Technologies</h5>
-                <div class="tech-stack">
-                  <div class="tech-item">
-                    <i class="bi bi-filetype-py"></i>
-                    <span>Python</span>
-                  </div>
-                  <div class="tech-item">
-                    <i class="bi bi-hdd-network"></i>
-                    <span>Wireshark</span>
-                  </div>
-                  <div class="tech-item">
-                    <i class="bi bi-shield-lock"></i>
-                    <span>SIEM</span>
-                  </div>
-                  <div class="tech-item">
-                    <i class="bi bi-cpu"></i>
-                    <span>Linux</span>
-                  </div>
-                  <div class="tech-item">
-                    <i class="bi bi-badge-vr"></i>
-                    <span>Virtualization</span>
-                  </div>
-                  <div class="tech-item">
-                    <i class="bi bi-github"></i>
-                    <span>GitHub</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="achievements-section" data-aos="fade-up" data-aos-delay="450">
-                <h5 class="achievements-title">Recent Achievements</h5>
-                <div class="achievement-list">
-                  <div class="achievement-item">
-                    <div class="achievement-date">2026</div>
-                    <div class="achievement-text">CompTIA Network +</div>
-                  </div>
-                  <div class="achievement-item">
-                    <div class="achievement-date">2026</div>
-                    <div class="achievement-text">CompTIA A+</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+    <!-- Resume Section | Concept A -->
+    <section id="resume" class="section pf-experience" aria-labelledby="pf-experience-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">04 / Professional background</p>
+          <h2 id="pf-experience-title">Experience &amp; Education</h2>
+          <p>A foundation of public service, technology administration and continuous professional development.</p>
         </div>
-
-      </div>
-
-    </section>
-
-    <!-- Section Divider -->
-    <hr class="section-divider" data-aos="fade-up" data-aos-delay="100">
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>Driven cybersecurity professional in training with 24 years of military and law enforcement experience, skilled in risk assessment, compliance, and team leadership. 
-          Currently pursuing a B.S. in Cybersecurity and Information Assurance at Western Governors University and certified through Google Cybersecurity, with hands-on 
-          proficiency in threat detection, vulnerability management, and Microsoft 365 administration. Recognized for developing data-driven training systems and fostering 
-          secure, efficient operations. Dedicated to continuous learning, collaboration, and applying a mission-first mindset to modern cybersecurity challenges.
-        </p>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row align-items-start">
-          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
-            <div class="professional-journey">
-              <div class="section-intro">
-                <div class="icon-wrapper">
-                  <i class="bi bi-briefcase-fill"></i>
-                </div>
-                <h2>Professional Experience</h2>
-              </div>
-
-              <div class="experience-timeline">
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
-                  <div class="timeline-dot"></div>
-                  <div class="timeline-content">
-                    <div class="position-meta">
-                      <span class="timeline-year">2024 - 2025</span>
-                    </div>
-                    <h3>Education Technician</h3>
-                    <h4>United States Department of Veterans Affairs</h4>
-                    <p>Delivered data-driven security and compliance training for over 1,500 staff across multiple departments, ensuring adherence to federal safety and privacy standards. 
-                      Developed a Power BI tracking system to monitor training completion and proactively identify compliance risks, strengthening institutional readiness. Integrated 
-                      cybersecurity awareness and risk mitigation practices into new employee onboarding, demonstrating initiative, analytical thinking, and the ability to apply technical 
-                      solutions to operational challenges.
-                    </p>
-                    <div class="key-achievements">
-                      <span class="achievement-tag">Team Leadership</span>
-                      <span class="achievement-tag">Strategic Planning</span>
-                      <span class="achievement-tag">Creative Vision</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="350">
-                  <div class="timeline-dot"></div>
-                  <div class="timeline-content">
-                    <div class="position-meta">
-                      <span class="timeline-year">2023 - 2023</span>
-                    </div>
-                    <h3>Assistant Rural Carrier</h3>
-                    <h4>United States Postal Service</h4>
-                    <p>Maintained strict adherence to federal procedures and schedules while managing sensitive information and ensuring timely, accurate delivery. Applied strong problem-solving and 
-                      communication skills to resolve route discrepancies and customer issues quickly and effectively. Demonstrated reliability, precision, and a mission-first mindset—qualities 
-                      directly transferable to cybersecurity operations, incident response, and procedural compliance roles.
-                    </p>
-                  </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
-                  <div class="timeline-dot"></div>
-                  <div class="timeline-content">
-                    <div class="position-meta">
-                      <span class="timeline-year">2006 - 2022</span>
-                    </div>
-                    <h3>Corrections Officer</h3>
-                    <h4>Spokane County</h4>
-                    <p>Maintained secure operations within a high-risk environment through continuous monitoring, policy enforcement, and risk assessment. Served as a Field Training Officer and Academy Instructor, 
-                      delivering instruction on de-escalation, emergency response, and procedural compliance. Performed forensic identification and documentation duties requiring precision, chain-of-custody awareness, 
-                      and strict adherence to established protocols—skills directly transferable to cybersecurity, incident response, and compliance roles. 
-                    </p>
-                  </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
-                  <div class="timeline-dot"></div>
-                  <div class="timeline-content">
-                    <div class="position-meta">
-                      <span class="timeline-year">1997 - 2005</span>
-                    </div>
-                    <h3>Combat Engineer</h3>
-                    <h4>United States Army</h4>
-                    <p>I supported military operations by planning, constructing, repairing, and removing infrastructure and obstacles to enable force mobility, survivability, and mission success in both combat and non-combat environments.
-                       In 1997, while deployed to Bosnia, I served as an instructor, training civilian media personnel in minefield recognition, hazard awareness, and safe withdrawal procedures in active operational areas.
-                       From 2003 to 2005, I supported combat engineering operations during Operation Iraqi Freedom, contributing to mission execution through mobility support, obstacle reduction, and infrastructure-related tasks in a combat environment.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <div class="pf-experience-grid">
+          <div>
+            <h3 class="pf-experience-heading"><i class="bi bi-briefcase" aria-hidden="true"></i> Professional Experience</h3>
+            <ol class="pf-career-timeline">
+              <li><article class="pf-career-card">
+                <p class="pf-career-date">2026 – Present <span>Volunteer IT administration</span></p>
+                <h4>Texas State Webmaster / Volunteer IT Administrator</h4>
+                <p class="pf-career-org">Combat Veterans Motorcycle Association® — Texas State</p>
+                <ul><li>Administer Microsoft 365, SharePoint Online, Teams, user accounts, security groups and access permissions.</li><li>Configure role-based access and document-library permissions; troubleshoot access issues.</li><li>Manage Cloudflare DNS, domains, hosting and TLS settings; document administrative procedures.</li></ul>
+              </article></li>
+              <li><article class="pf-career-card">
+                <p class="pf-career-date">2025 – Present <span>Volunteer IT administration</span></p>
+                <h4>Chapter Webmaster / Volunteer IT Administrator</h4>
+                <p class="pf-career-org">Combat Veterans Motorcycle Association® Texas 23-1</p>
+                <ul><li>Administer production WordPress infrastructure, plugins, hosting, updates and backups.</li><li>Troubleshoot website and access issues and implement technical improvements with chapter leadership.</li></ul>
+              </article></li>
+              <li><article class="pf-career-card">
+                <p class="pf-career-date">Apr 2024 – Feb 2025</p>
+                <h4>Education Technician</h4>
+                <p class="pf-career-org">U.S. Department of Veterans Affairs · Spokane, WA</p>
+                <ul><li>Developed and delivered safety and compliance training to over 1,500 staff.</li><li>Created and maintained Power BI dashboards to track training compliance and system usage.</li><li>Diagnosed software access and training-system issues, escalated complex problems and documented incidents and resolutions.</li></ul>
+              </article></li>
+              <li><article class="pf-career-card">
+                <p class="pf-career-date">May 2023 – Oct 2023</p>
+                <h4>Rural Carrier Assistant</h4>
+                <p class="pf-career-org">U.S. Postal Service · Spokane, WA</p>
+                <ul><li>Resolved customer issues under time constraints while following standardized operational procedures.</li></ul>
+              </article></li>
+              <li><article class="pf-career-card">
+                <p class="pf-career-date">Sep 2006 – May 2022</p>
+                <h4>Correction Officer</h4>
+                <p class="pf-career-org">Spokane County · Spokane, WA</p>
+                <ul><li>Assessed, prioritized and resolved incidents in a high-risk operational environment.</li><li>Served as a Field Training Officer and Instructor.</li><li>Maintained chain-of-custody records and procedural documentation; performed forensic identification and detailed reporting.</li></ul>
+              </article></li>
+              <li><article class="pf-career-card">
+                <p class="pf-career-date">1997 – 2005</p>
+                <h4>Combat Engineer</h4>
+                <p class="pf-career-org">United States Army</p>
+                <ul><li>Executed risk mitigation and safety protocols in support of Operation Noble Eagle and Operation Iraqi Freedom.</li><li>Delivered safety training and conducted hazard assessments in high-risk environments.</li></ul>
+              </article></li>
+            </ol>
           </div>
+          <div class="pf-education-column">
+            <h3 class="pf-experience-heading"><i class="bi bi-mortarboard" aria-hidden="true"></i> Education</h3>
+            <article class="pf-education-card">
+              <i class="bi bi-mortarboard pf-education-icon" aria-hidden="true"></i>
+              <p class="pf-career-date">In progress</p>
+              <h4>Western Governors University</h4>
+              <p class="pf-degree">B.S. Cybersecurity and Information Assurance</p>
+              <p>Expected graduation: 2027</p>
+              <p>Developing practical skills in defensive security, identity and access management, networking and information assurance through coursework and hands-on labs.</p>
+              <h5 class="pf-academic-recognition">
+                <i class="bi bi-award" aria-hidden="true"></i>
+                Academic Recognition
+              </h5>
 
-          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
-            <div class="education-skills">
-              <div class="section-intro">
-                <div class="icon-wrapper">
-                  <i class="bi bi-mortarboard-fill"></i>
-                </div>
-                <h2>Education &amp; Qualifications</h2>
-              </div>
-
-              <div class="education-grid">
-                <div class="education-card primary" data-aos="zoom-in" data-aos-delay="300">
-                  <div class="education-header">
-                    <div class="degree-icon">
-                      <i class="bi bi-cpu"></i>
-                    </div>
-                    <div class="degree-info">
-                      <h3>Bachelor of Cybersecurity and Information Assurance</h3>
-                      <p class="institution">Western Governors University</p>
-                      <span class="graduation-year">2025 - Current</span>
-                    </div>
-                  </div>
-                  <div class="education-details">
-                    <p>Pursuing a competency-based degree focused on network defense, threat management, and information assurance through hands-on labs and real-world simulations. Building advanced skills in risk assessment, system hardening, and cloud security while aligning coursework with current industry frameworks such as NIST and ISO.</p>
-                    <div class="honors">
-                    </div>
-                  </div>
-                </div>
-
-                <div class="education-card primary" data-aos="zoom-in" data-aos-delay="350">
-                  <div class="education-header">
-                    <div class="degree-icon">
-                      <i class="bi bi-shield-fill"></i>
-                    </div>
-                    <div class="degree-info">
-                      <h3>Associate of Applied Science in Law Enforcement</h3>
-                      <p class="institution">Spokane Community College</p>
-                      <span class="graduation-year">2001 - 2005</span>
-                    </div>
-                  </div>
-                  <div class="education-details">
-                    <p>Earned a degree emphasizing ethics, criminal justice procedures, and crisis management, establishing a strong foundation in discipline, compliance, and situational awareness. Developed leadership, investigation, and communication skills that now strengthen a proactive and analytical approach to cybersecurity and risk mitigation.</p>
-                     <div class="honors">
-                      <span class="honor-badge">President's Honor Roll x 2</span>
-                      <span class="honor-badge">Vice President's Honor Roll x 4 </span>
-                     </div>
-                  </div>
-                </div>
-
-                <div class="education-card primary" data-aos="zoom-in" data-aos-delay="400">
-                  <div class="education-header">
-                    <div class="degree-icon">
-                      <i class="bi bi-award"></i>
-                    </div>
-                    <div class="degree-info">
-                      <h3>Professional Certifications</h3>
-                      <p class="institution">Various Providers</p>
-                      <span class="graduation-year">Ongoing</span>
-                    </div>
-                  </div>
-
-                  <div class="certification-section">
-                    <div class="certifications">
-                      <div class="cert-item">
-                        <i class="bi bi-patch-check"></i>
-                        <div class="cert-details">
-                          <span class="cert-name">Google Cybersecurity</span>
-                          <span class="cert-provider">Coursera • 2024</span>
-                        </div>
-                      </div>
-                      <div class="cert-item">
-                        <i class="bi bi-patch-check"></i>
-                        <div class="cert-details">
-                          <span class="cert-name">CompTIA A+</span>
-                          <span class="cert-provider">CompTIA • 2026</span>
-                        </div>
-                      </div>
-                      <div class="cert-item">
-                        <i class="bi bi-patch-check"></i>
-                        <div class="cert-details">
-                          <span class="cert-name">CompTIA Network +</span>
-                          <span class="cert-provider">CompTIA • 2026</span>
-                        </div>
-                      </div>
-                      <div class="cert-item">
-                        <i class="bi bi-patch-check"></i>
-                        <div class="cert-details">
-                          <span class="cert-name">CompTIA Security +</span>
-                          <span class="cert-provider">CompTIA • 2026</span>
-                        </div>
-                      </div>
-                      <div class="cert-item">
-                        <i class="bi bi-patch-check"></i>
-                        <div class="cert-details">
-                          <span class="cert-name">CompTIA Project +</span>
-                          <span class="cert-provider">CompTIA • 2026</span>
-                        </div>
-                      </div>
-                      <div class="cert-item">
-                        <i class="bi bi-patch-check"></i>
-                        <div class="cert-details">
-                          <span class="cert-name">ITIL® 4 Foundation</span>
-                          <span class="cert-provider">PeopleCert • 2026</span>
-                        </div>
-                      </div>
-                      <div class="cert-item">
-                        <i class="bi bi-patch-check"></i>
-                        <div class="cert-details">
-                          <span class="cert-name">CompTIA CIOS</span>
-                          <span class="cert-provider">CompTIA • 2026</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>  
-              </div>
-            </div>
+              <ul class="pf-education-honors">
+                <li>
+                  <strong>WGU Excellence Award</strong><br>
+                  Managing Information Security<br>
+                  November 2026 — Recognized for exemplary
+                  work on Task 2.
+                </li>
+              </ul>
+            </article>
+            <article class="pf-education-card">
+              <i class="bi bi-award pf-education-icon" aria-hidden="true"></i>
+              <p class="pf-career-date">Completed · August 2005</p>
+              <h4>Spokane Community College</h4>
+              <p class="pf-degree">A.A.S. Law Enforcement</p>
+              <ul class="pf-education-honors"><li>President's Honor Roll × 2</li><li>Vice President's Honor Roll × 4</li></ul>
+            </article>
+            <article class="pf-education-card">
+              <i class="bi bi-file-earmark-text pf-education-icon" aria-hidden="true"></i>
+              <h4>Professional Resume</h4>
+              <p>Download a detailed overview of my qualifications, technical projects and professional experience.</p>
+              <a class="pf-button pf-button-primary" href="assets/docs/Richard_P_Blair_Resume.pdf" download> <i class="bi bi-download" aria-hidden="true"></i> Download Resume (PDF) </a>
+            </article>
+            <article class="pf-education-card">
+              <i class="bi bi-shield-check pf-education-icon" aria-hidden="true"></i>
+              <h4>Professional Credentials</h4>
+              <p>Six individual credentials and two CompTIA stackable certifications.</p>
+              <a class="pf-button pf-button-secondary" href="#certifications">View Certifications <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </article>
           </div>
         </div>
       </div>
     </section><!-- /Resume Section -->
 
-        <!-- Section Divider -->
-    <hr class="section-divider" data-aos="fade-up" data-aos-delay="100">
+    <!-- Portfolio Section | Concept A -->
+    <section id="portfolio" class="section pf-projects" aria-labelledby="pf-projects-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">05 / Applied technical experience</p>
+          <h2 id="pf-projects-title">Featured Projects</h2>
+          <p>Turning cybersecurity knowledge into practical, documented technical solutions through hands-on labs and development projects.</p>
+        </div>
 
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p><strong>Welcome to my digital sandbox — where curiosity meets caffeine and code meets chaos. This portfolio is a living project, constantly changing as I learn, break, fix, and teach along the way. Stop by often; I promise at least one new experiment and a few fewer bugs each time. I believe learning is best shared, so each project comes with a story — not just about what worked, but what didn’t. After all, in cybersecurity and life, every “oops” is just a prequel to innovation.</strong></p>
-      </div>
+        <div class="pf-project-filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-project-filter="all" aria-pressed="true" aria-controls="pf-project-list">All Projects</button>
+          <button type="button" data-project-filter="identity" aria-pressed="false" aria-controls="pf-project-list">Identity &amp; Access</button>
+          <button type="button" data-project-filter="infrastructure" aria-pressed="false" aria-controls="pf-project-list">Infrastructure</button>
+          <button type="button" data-project-filter="development" aria-pressed="false" aria-controls="pf-project-list">Development</button>
+        </div>
+        <p class="visually-hidden" id="pf-project-status" role="status" aria-live="polite"></p>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="portfolio-layout isotope-layout" data-layout="masonry" data-default-filter="*" data-sort="original-order">
-          <div class="filters-wrapper" data-aos="fade-up" data-aos-delay="200">
-            <ul class="isotope-filters portfolio-filters">
-              <li data-filter="*" class="filter-active">All Work</li>
-              <li data-filter=".filter-lab-portfolio">Lab &amp; Portfolio</li>
-              <li data-filter=".filter-cloud-infrastructure">Cloud &amp; Infrastructure</li>
-              <li data-filter=".filter-tools">Tools &amp; Scripts</li>
-              <li data-filter=".filter-learning">Learning &amp; Education</li>
-            </ul>
-          </div>
-
-          <div class="row gy-5 portfolio-container isotope-container align-items-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="col-12 col-md-6 col-lg-4 portfolio-item isotope-item filter-lab-portfolio">
-              <div class="portfolio-card">
-                <div class="portfolio-image">
-                  <img src="assets/img/portfolio/Homelab.png" class="img-fluid" alt="Virtual cybersecurity home lab" loading="lazy" decoding="async">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-actions">
-                      <a href="assets/img/portfolio/Homelab.png" class="glightbox action-btn preview-btn" title="Home Lab"><i class="bi bi-eye"></i></a>
-                      <a href="home-lab.html" class="action-btn details-btn" title="View Project"><i class="bi bi-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-content">
-                  <div class="portfolio-meta">
-                    <span class="portfolio-category">Lab Setup & Portfolio</span>
-                    <span class="portfolio-year">2026</span>
-                  </div>
-                  <h3 class="portfolio-title">Home Lab setup</h3>
-                  <p class="portfolio-description">I built a virtual cybersecurity home lab using Oracle VirtualBox and a pfSense firewall so I can practice
-                  networking, system administration, traffic analysis, and security testing — without my neighbors calling
-                  the FBI because my “learning” looks suspicious from the outside.</p>
-                </div>
+        <div class="pf-project-list" id="pf-project-list">
+          <article class="pf-project-card" data-project-category="identity" aria-labelledby="pf-project-ad">
+            <div class="pf-project-media">
+              <img src="assets/img/active_directory/Active%20directory%20Cover.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="pf-project-content">
+              <div class="pf-project-meta"><span>Identity &amp; access management</span><span>2026</span></div>
+              <h3 id="pf-project-ad">Active Directory &amp; Identity Management Lab</h3>
+              <p>Deployed a Windows Server 2022 domain controller and configured centralized identity management, Group Policy, department-based security groups and resource permissions.</p>
+              <p class="pf-project-evidence"><i class="bi bi-check-circle" aria-hidden="true"></i> Validated domain access, workstation policies and authorized versus unauthorized file access.</p>
+              <ul class="pf-project-tags" aria-label="Technologies"><li>Windows Server 2022</li><li>Active Directory</li><li>RBAC</li><li>Group Policy</li><li>NTFS</li><li>DNS</li></ul>
+              <div class="pf-project-actions">
+                <a class="pf-button pf-button-primary" href="active-directory-domain.html" aria-label="View Active Directory and Identity Management Lab project">View Project <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair/Active-Directory-Domain-Lab" target="_blank" rel="noopener noreferrer" aria-label="Active Directory project repository (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i> Repository <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </div>
+          </article>
 
-            <div class="col-12 col-md-6 col-lg-4 portfolio-item isotope-item filter-lab-portfolio">
-              <div class="portfolio-card">
-                <div class="portfolio-image">
-                  <img src="assets/img/profile-page/OctoCat Sign.png" class="img-fluid" alt="Create a GitHub Page" loading="lazy" decoding="async">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-actions">
-                      <a href="assets/img/profile-page/OctoCat Sign.png" class="glightbox action-btn preview-btn" title="Digital Workspace"><i class="bi bi-eye"></i></a>
-                      <a href="how-to-build-a-profile-page.html" class="action-btn details-btn" title="View Project"><i class="bi bi-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-content">
-                  <div class="portfolio-meta">
-                    <span class="portfolio-category">Lab & Portfolio</span>
-                    <span class="portfolio-year">2026</span>
-                  </div>
-                  <h3 class="portfolio-title">GitHub Setup</h3>
-                  <p class="portfolio-description">This project documents how I built a personal GitHub Pages website to showcase my projects, labs, 
-                    and learning journey — without paying for hosting or monthly fees (because I’m new to IT, not new to budgeting).</p>
-                </div>
+          <article class="pf-project-card" data-project-category="infrastructure" aria-labelledby="pf-project-lab">
+            <div class="pf-project-media">
+              <img src="assets/img/portfolio/Homelab.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="pf-project-content">
+              <div class="pf-project-meta"><span>Network &amp; infrastructure</span><span>2026</span></div>
+              <h3 id="pf-project-lab">Virtual Cybersecurity Home Lab</h3>
+              <p>Built an isolated virtual lab for networking, systems administration and controlled security practice using a pfSense firewall, Windows and Linux virtual machines.</p>
+              <p class="pf-project-evidence"><i class="bi bi-check-circle" aria-hidden="true"></i> Documented network topology and verified connectivity and SSH access.</p>
+              <ul class="pf-project-tags" aria-label="Technologies"><li>VirtualBox</li><li>pfSense</li><li>Windows Server</li><li>Ubuntu</li><li>Kali Linux</li><li>SSH</li></ul>
+              <div class="pf-project-actions">
+                <a class="pf-button pf-button-primary" href="home-lab.html" aria-label="View Virtual Cybersecurity Home Lab project">View Project <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair/Home-Lab-Setup" target="_blank" rel="noopener noreferrer" aria-label="Home lab project repository (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i> Repository <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </div>
+          </article>
 
-            <div class="col-12 col-md-6 col-lg-4 portfolio-item isotope-item filter-lab-portfolio">
-              <div class="portfolio-card">
-                <div class="portfolio-image">
-                  <img src="assets/img/active_directory/Active directory Cover.png" class="img-fluid" alt="Active Directory Domain Lab" loading="lazy" decoding="async">
-                  <div class="portfolio-overlay">
-                    <div class="portfolio-actions">
-                      <a href="assets/img/active_directory/Active directory Cover.png" class="glightbox action-btn preview-btn" title="Digital Workspace"><i class="bi bi-eye"></i></a>
-                      <a href="active-directory-domain.html" class="action-btn details-btn" title="View Project"><i class="bi bi-arrow-up-right"></i></a>
-                    </div>
-                  </div>
-                </div>
-                <div class="portfolio-content">
-                  <div class="portfolio-meta">
-                    <span class="portfolio-category">Lab & Portfolio</span>
-                    <span class="portfolio-year">2026</span>
-                  </div>
-                  <h3 class="portfolio-title">Active Directory Domain </h3>
-                  <p class="portfolio-description">This project documents the process of building and configuring an Active Directory domain to gain hands-on
-                     experience with domain setup, core services, Organizational Units, and Group Policy management.
-                  </p>
-                </div>
+          <article class="pf-project-card" data-project-category="development" aria-labelledby="pf-project-web">
+            <div class="pf-project-media">
+              <img src="assets/img/profile-page/OctoCat%20Sign.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="pf-project-content">
+              <div class="pf-project-meta"><span>Development &amp; deployment</span><span>2026</span></div>
+              <h3 id="pf-project-web">Professional Cybersecurity Portfolio</h3>
+              <p>Customized and deployed a professional portfolio website using GitHub Pages, HTML, CSS and a Bootstrap-based template to showcase technical work and continued learning.</p>
+              <p class="pf-project-evidence"><i class="bi bi-check-circle" aria-hidden="true"></i> Documented the development workflow, version control and website deployment.</p>
+              <ul class="pf-project-tags" aria-label="Technologies"><li>Git</li><li>GitHub Pages</li><li>HTML &amp; CSS</li><li>Bootstrap</li><li>VS Code</li></ul>
+              <div class="pf-project-actions">
+                <a class="pf-button pf-button-primary" href="how-to-build-a-profile-page.html" aria-label="View Professional Cybersecurity Portfolio project">View Project <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair/How-to-build-a-profile-page" target="_blank" rel="noopener noreferrer" aria-label="Portfolio project repository (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i> Repository <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </div>
+          </article>
+        </div>
 
-          </div>
+        <div class="pf-project-more">
+          <i class="bi bi-github pf-project-more-icon" aria-hidden="true"></i>
+          <div><h3>Explore More on GitHub</h3><p>Technical documentation, project repositories and ongoing professional development.</p></div>
+          <a class="pf-button pf-button-secondary" href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer">Visit GitHub Profile <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
         </div>
       </div>
-    </section>
-    <!-- /Portfolio Section -->
+    </section><!-- /Portfolio Section -->
 
-    <!-- Section Divider -->
-    <hr class="section-divider" data-aos="fade-up" data-aos-delay="100">
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>If you have a project inquiry or just want to connect, please don't hesitate to reach out. I may not have the perfect answer right away
-           (let's be real, that's a 50/50 chance), but I can absolutely promise you 110% effort and a quick response time</p>
-      </div>
 
-      <div class="container" data-aos="fade-up">
-        <div class="row gy-4">
-          <div class="col-lg-5">
-            <div class="info-item">
-              <div class="info-icon">
-                <i class="bi bi-chat-dots"></i>
-              </div>
-              <div class="info-content">
-                <h4>Let's Connect</h4>
-              </div>
+        <!-- Contact Section | Concept A -->
+    <section id="contact" class="section pf-contact" aria-labelledby="pf-contact-title">
+      <div class="container">
+        <div class="pf-section-heading">
+          <p class="pf-kicker">06 / Professional connections</p>
+          <h2 id="pf-contact-title">Let's Connect</h2>
+          <p>Open to 2027 cybersecurity internship opportunities, professional networking, mentorship and technical collaboration.</p>
+        </div>
+        <div class="pf-contact-grid">
+          <div class="pf-contact-links">
+            <a class="pf-contact-card" href="https://www.linkedin.com/in/richardpblair/" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-linkedin pf-contact-icon" aria-hidden="true"></i>
+              <div><h3>LinkedIn</h3><p>Professional networking</p><span>Connect with me <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></span></div>
+            </a>
+            <a class="pf-contact-card" href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-github pf-contact-icon" aria-hidden="true"></i>
+              <div><h3>GitHub</h3><p>Technical projects and documentation</p><span>Explore my repositories <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></span></div>
+            </a>
+            <div class="pf-contact-card">
+              <i class="bi bi-geo-alt pf-contact-icon" aria-hidden="true"></i>
+              <div><h3>Location</h3><p>Dallas–Fort Worth, Texas</p><span>United States</span></div>
             </div>
-
-            <div class="contact-details">
-              <div class="detail-item">
-                <div class="detail-icon">
-                  <i class="bi bi-envelope-open"></i>
-                </div>
-                <div class="detail-content">
-                  <span class="detail-label">Email me</span>
-                  <span class="detail-value">richardpblair@gmail.com</span>
-                </div>
-              </div>
-
-              <div class="detail-item">
-                <div class="detail-icon">
-                  <i class="bi bi-geo-alt-fill"></i>
-                </div>
-                <div class="detail-content">
-                  <span class="detail-label">Visit me</span>
-                  <span class="detail-value">Dallas, TX 75226</span>
-                </div>
-              </div>
+            <div class="pf-contact-availability">
+              <p class="pf-kicker"><i class="bi bi-circle-fill" aria-hidden="true"></i> Seeking 2027 internships</p>
+              <p>Security Operations · Identity &amp; Access Management · Cloud Security · Incident Response</p>
             </div>
           </div>
-
-          <div class="col-lg-7">
-            <div class="form-wrapper">
-              <div class="form-header">
-                <h3>Send me a message</h3>
+          <div class="pf-contact-form-card">
+            <h3>Send a message</h3>
+            <p class="pf-form-intro">For internship inquiries, project discussions or professional connections. All fields are required.</p>
+            <form action="https://formspree.io/f/mblzvpbq" method="POST" aria-describedby="pf-form-privacy">
+              <div class="pf-form-row">
+                <div class="pf-form-field">
+                  <label for="fullName">Full name</label>
+                  <input id="fullName" name="name" type="text" autocomplete="name" maxlength="120" required>
+                </div>
+                <div class="pf-form-field">
+                  <label for="emailAddress">Email address</label>
+                  <input id="emailAddress" name="email" type="email" autocomplete="email" maxlength="254" required>
+                </div>
               </div>
-
-              <form action="https://formspree.io/f/mblzvpbq" method="POST">
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label for="fullName">Full Name</label>
-                      <input id="fullName" name="name" type="text" required autocomplete="name">
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label for="emailAddress">Email Address</label>
-                      <input id="emailAddress" name="email" type="email" required autocomplete="email">
-                    </div>
-                  </div>
-                </div>
-
-                <div class="form-group">
-                  <label for="subject">Subject</label>
-                  <input id="subject" name="subject" type="text" required autocomplete="organization-title">
-                </div>
-
-                <div class="form-group">
-                  <label for="projectMessage">Message</label>
-                  <textarea id="projectMessage" name="message" rows="5" required></textarea>
-                </div>
-
-                <button type="submit" class="submit-btn">
-                  <span>Send Message</span>
-                  <i class="bi bi-arrow-right"></i>
-                </button>
-              </form>
-            </div>
+              <div class="pf-form-field">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" maxlength="160" required>
+              </div>
+              <div class="pf-form-field">
+                <label for="projectMessage">Message</label>
+                <textarea id="projectMessage" name="message" rows="6" maxlength="4000" required></textarea>
+              </div>
+              <!-- Formspree honeypot. Leave blank; not available to keyboard or screen reader users. -->
+              <div hidden><label for="pf-gotcha">Leave this field empty</label><input id="pf-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+              <p id="pf-form-privacy" class="pf-form-privacy"><i class="bi bi-shield-lock" aria-hidden="true"></i> Messages are submitted via Formspree. Please do not include passwords, confidential information or sensitive personal data.</p>
+              <button type="submit" class="pf-button pf-button-primary"><i class="bi bi-send" aria-hidden="true"></i> Send Message</button>
+            </form>
           </div>
         </div>
       </div>
     </section>
   </main>
-  
-  <footer id="footer" class="footer light-background">
+
+  <!-- Footer | Concept A -->
+  <footer id="footer" class="pf-footer">
     <div class="container">
-      <h3 class="sitename">Richard Blair</h3>
-      <p>Cybersecurity Student • Continuous Learner • Mission-Driven Innovator<br>Building a safer digital world, one project at a time.</p>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/richardpblair" class="github" aria-label="GitHub: richardpblair" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/richardpblair/" class="linkedin" aria-label="LinkedIn: Richard Blair" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+      <div class="pf-footer-top">
+        <div class="pf-footer-brand">
+          <a href="#hero" class="pf-brand" aria-label="Richard P. Blair — Home">
+            <span class="pf-brand-mark" aria-hidden="true"><i class="bi bi-shield-lock"></i></span>
+            <span>Richard P. Blair<small>Cybersecurity &amp; Information Assurance</small></span>
+          </a>
+          <p>U.S. Army veteran · CompTIA certified · WGU cybersecurity student</p>
+        </div>
+        <nav class="pf-footer-links" aria-label="Footer navigation">
+          <a href="#about">About</a><a href="#certifications">Credentials</a><a href="#portfolio">Projects</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="pf-footer-social">
+          <a href="https://github.com/richardpblair" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/richardpblair/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+        </div>
       </div>
-      <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Richard Blair</strong> <span>All Rights Reserved</span>
-        </div>
-        <div class="credits">
-          Designed by <a href="https://bootstrapmade.com/mypage-bootstrap-personal-template/" rel="noopener noreferrer">BootstrapMade with template MyPage</a>
-        </div>
+      <p class="pf-footer-motto">Build it. Break it safely. Understand it. Secure it. Document it.</p>
+      <div class="pf-footer-bottom">
+        <p>&copy; 2026 Richard P. Blair. All rights reserved.</p>
+        <p>Design adapted from <a href="https://bootstrapmade.com/mypage-bootstrap-personal-template/">BootstrapMade MyPage</a>.</p>
       </div>
     </div>
   </footer>
 
+
+
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#hero" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"> <i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
+  <!-- Homepage Navigation -->
+  <script src="assets/js/homepage.js" defer></script>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <!-- Portfolio Project Filters -->
+  <script src="assets/js/project-filters.js" defer></script>
 
 </body>
 
