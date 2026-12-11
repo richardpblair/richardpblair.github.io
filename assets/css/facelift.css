@@ -161,3 +161,97 @@ body.index-page #hero.pf-hero { min-height: auto; padding: 100px 0 48px; display
   .index-page .pf-learning-card { padding: 16px; }
 }
 @media (max-width: 359px) { .index-page .pf-cert-grid { grid-template-columns: 1fr; } }
+/* Concept A | Stage 3: Technical competencies. Append to facelift.css. */
+.index-page .pf-skills > .container { padding-inline: 24px; }
+.index-page .pf-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.index-page .pf-skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  background: var(--surface-color);
+  border: 1px solid var(--pf-border);
+  border-radius: 12px;
+  padding: clamp(20px, 3vw, 32px);
+}
+.index-page .pf-skill-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--pf-border);
+  border-radius: 8px;
+  color: #E3C46F;
+  background: var(--background-color);
+  font-size: 1.4rem;
+  margin-bottom: 18px;
+}
+.index-page .pf-skill-card h3,
+.index-page .pf-strengths h3 {
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  line-height: 1.4;
+  font-weight: 650;
+  letter-spacing: -.02em;
+  margin: 0 0 8px;
+}
+.index-page .pf-skill-context {
+  color: var(--pf-teal);
+  font-size: .8rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+.index-page .pf-skill-description {
+  color: var(--pf-muted);
+  font-size: .925rem;
+  line-height: 1.75;
+  margin: 0 0 20px;
+}
+.index-page .pf-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: auto 0 0;
+}
+.index-page .pf-skill-tags li {
+  color: var(--default-color);
+  background: #193A49;
+  border: 1px solid var(--pf-border);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: .8rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.index-page .pf-strengths {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  border: 1px solid var(--pf-border);
+  border-left: 3px solid var(--accent-color);
+  border-radius: 0 12px 12px 0;
+  background: var(--surface-color);
+  margin-top: 24px;
+  padding: 24px;
+}
+.index-page .pf-strengths .pf-skill-icon { margin: 0; }
+.index-page .pf-strengths p {
+  color: var(--pf-muted);
+  line-height: 1.7;
+  margin: 0;
+}
+@media (max-width: 991.98px) {
+  .index-page .pf-skills-grid { gap: 16px; }
+}
+@media (max-width: 767.98px) {
+  .index-page .pf-skills > .container { padding-inline: 20px; }
+  .index-page .pf-skills-grid { grid-template-columns: 1fr; }
+  .index-page .pf-strengths { padding: 18px; gap: 12px; }
+}
