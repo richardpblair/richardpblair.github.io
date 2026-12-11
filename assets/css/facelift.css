@@ -255,3 +255,129 @@ body.index-page #hero.pf-hero { min-height: auto; padding: 100px 0 48px; display
   .index-page .pf-skills-grid { grid-template-columns: 1fr; }
   .index-page .pf-strengths { padding: 18px; gap: 12px; }
 }
+/* Concept A | Stage 4: Experience and education. Append to facelift.css. */
+.index-page .pf-experience > .container { padding-inline: 24px; }
+.index-page .pf-experience-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+.index-page .pf-experience-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 650;
+  margin: 0 0 24px;
+  line-height: 1.4;
+}
+.index-page .pf-experience-heading i { color: #E3C46F; flex-shrink: 0; }
+.index-page .pf-career-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 23px;
+  border-left: 1px solid var(--pf-border);
+  display: grid;
+  gap: 20px;
+}
+.index-page .pf-career-timeline > li { position: relative; min-width: 0; }
+.index-page .pf-career-timeline > li::before {
+  content: "";
+  position: absolute;
+  top: 31px;
+  left: -30px;
+  width: 13px;
+  height: 13px;
+  border: 2px solid var(--accent-color);
+  border-radius: 50%;
+  background: var(--background-color);
+}
+.index-page .pf-career-card,
+.index-page .pf-education-card {
+  min-width: 0;
+  background: var(--surface-color);
+  border: 1px solid var(--pf-border);
+  border-radius: 12px;
+  padding: clamp(20px, 2.6vw, 30px);
+}
+.index-page .pf-career-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 0 0 10px;
+  color: var(--pf-teal);
+  font-size: .8rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.index-page .pf-career-date span {
+  color: #E3C46F;
+  border: 1px solid var(--pf-border);
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-weight: 500;
+}
+.index-page .pf-career-card h4,
+.index-page .pf-education-card h4 {
+  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+  margin: 0 0 8px;
+}
+.index-page .pf-career-org,
+.index-page .pf-education-card .pf-degree {
+  color: #E3C46F;
+  font-size: .9rem;
+  font-weight: 500;
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+.index-page .pf-career-card ul,
+.index-page .pf-education-honors {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 8px;
+  font-size: .925rem;
+  line-height: 1.7;
+  color: var(--pf-muted);
+}
+.index-page .pf-career-card li::marker,
+.index-page .pf-education-honors li::marker { color: var(--accent-color); }
+.index-page .pf-education-card + .pf-education-card { margin-top: 20px; }
+.index-page .pf-education-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--pf-border);
+  border-radius: 8px;
+  color: #E3C46F;
+  background: var(--background-color);
+  font-size: 1.4rem;
+  margin-bottom: 18px;
+}
+.index-page .pf-education-card p:not(.pf-career-date):not(.pf-degree) {
+  color: var(--pf-muted);
+  font-size: .925rem;
+  line-height: 1.75;
+  margin: 0 0 14px;
+}
+.index-page .pf-education-card p:last-child { margin-bottom: 0; }
+.index-page .pf-education-card .pf-button { max-width: 100%; text-align: center; }
+@media (max-width: 991.98px) {
+  .index-page .pf-experience-grid { grid-template-columns: 1fr; gap: 40px; }
+  .index-page .pf-education-column { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .index-page .pf-education-column > .pf-experience-heading { grid-column: 1 / -1; margin-bottom: 0; }
+  .index-page .pf-education-card + .pf-education-card { margin-top: 0; }
+}
+@media (max-width: 767.98px) {
+  .index-page .pf-experience > .container { padding-inline: 20px; }
+  .index-page .pf-career-timeline { padding-left: 16px; }
+  .index-page .pf-career-timeline > li::before { left: -23px; }
+  .index-page .pf-education-column { grid-template-columns: 1fr; }
+  .index-page .pf-education-card .pf-button { width: 100%; }
+}
